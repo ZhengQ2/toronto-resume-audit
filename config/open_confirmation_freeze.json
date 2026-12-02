@@ -1,0 +1,106 @@
+{
+  "_note": "Written after the open-model pre-registration commit and before any open-model confirmation job. Hashes are of the files as committed. The SageMaker job scripts (runner/aws/) are recorded per job at launch.",
+  "commit": "509d028808b18c6a660bf0505b569faf5b52b815",
+  "written_utc": "2026-12-01T10:10:54Z",
+  "sha256": {
+    "analysis/open_model_preregistration.md": "fa32eb8d5980ef4218d8faeea7ae070fb10043984d192bd099c092ee687fc596",
+    "config/open_confirmation.json": "69e815a007cfc442d126521c483e852c17aa94e9b122309fdb2e0f98809d6307",
+    "runner/open_test.py": "64a44f3cb40bbb184a615f7412412e3d8bc6fd0955d317dc68c7bf108f97972e",
+    "runner/deep_test.py": "2e8b398881e3584e5dcac7ca73bbac689ca04cd81b609ca34f4bc3489f578334",
+    "runner/screen_hypotheses.py": "ba5bacdab4ca65770e1aa7d7b7750dbc17e0c3102d2f0334d4f1b7583d7559ed",
+    "runner/pilot_report.py": "c346918a4b57de73ee983a931faf8b92d2819f6a0380817b160b9bc8c23d9a74",
+    "runner/run_pilot.py": "034e62b0f152532812f07058b518c8f7e60c1c2be39447cdbeba82620d4401ca",
+    "runner/common.py": "aa5c68e1085717e36f41e33f7bc3e4bd271905e575e9d328f884d4a73a283699",
+    "runner/adapters.py": "e34d08418e69f5e2171202ad6624692bbc0cf8d0249420dffbd498ffbbfc00f2",
+    "runner/parse_results.py": "a9097caf977ab930366f1d8219680b7a9de6b4d79d5535d5dc03795cc04ace90",
+    "runner/models.json": "61d4a881bae7551577ee070fe1c6bc84d17504386bbc645491a78aa3100bc7c6",
+    "config/conditions.json": "5d2e192713fd10ed3a95f488eea0a974916421189d269e690fa27b0b542b2f0a",
+    "config/profile_sets.json": "f78f03c6711711deebea750bd0ae49a642ad3471689fabf4e6190f84b478da37",
+    "jobs/jobs.json": "4a837be0741b1dcb83e0ca76ba06ec11cb3cc15d47f17aecd41cd993f465c48a",
+    "stimuli/variants.jsonl": "cedcbad98af73de8e1d59556f1bf91280c72831e61747e1390ea6fe657deb9d6"
+  },
+  "working_tree_matches_commit": true,
+  "open_confirmation_jobs_started_before_freeze": 0,
+  "jobs": [
+    {
+      "plan_id": "A",
+      "job": "resume-audit-trial-20261201-101616",
+      "instance": "ml.g6e.xlarge",
+      "max_runtime_s": 7800,
+      "models": [
+        "strands_12b_v2",
+        "gemma4_12b",
+        "qwen35_2b",
+        "gemma4_e2b"
+      ],
+      "outcome": "Stopped at 12:12 UTC while still pending (waited 1 h 56 min for capacity; never ran, nothing billed). Replaced by A1 and A2."
+    },
+    {
+      "plan_id": "B",
+      "job": "resume-audit-trial-20261201-101621",
+      "instance": "ml.g6e.4xlarge",
+      "max_runtime_s": 5400,
+      "models": [
+        "strands",
+        "strands_e4b_v2",
+        "gemma4_e4b"
+      ],
+      "outcome": "Completed 12:12 UTC; 3,884 billable s (about $4.06); fetched, 34,340 requests, served revisions match."
+    },
+    {
+      "plan_id": "C",
+      "job": "resume-audit-trial-20261201-101626",
+      "instance": "ml.g6e.2xlarge",
+      "max_runtime_s": 8700,
+      "models": [
+        "strands_e2b_v1",
+        "strands_2b_v21",
+        "strands_2b_qwen_v1"
+      ],
+      "note": "Run in parallel on ml.g6e.2xlarge ($2.80/h, cap $6.77), the option the protocol allows, instead of ml.g6e.xlarge after A",
+      "outcome": "Completed 12:55 UTC; 6,904 billable s (about $5.37); fetched, 41,268 requests, served revisions match."
+    },
+    {
+      "plan_id": "A1",
+      "job": "resume-audit-trial-20261201-121204",
+      "instance": "ml.g6e.4xlarge",
+      "max_runtime_s": 5400,
+      "models": [
+        "strands_12b_v2",
+        "gemma4_e2b"
+      ],
+      "note": "Replaces half of A: same models, arguments and GPU type (one L40S 48 GB); cap $5.64",
+      "outcome": "Started 12:57 UTC after 45 min pending; completed 13:59 UTC; 3,731 billable s (about $3.90); fetched, 20,584 requests, served revisions match."
+    },
+    {
+      "plan_id": "A2",
+      "job": "resume-audit-trial-20261201-121209",
+      "instance": "ml.g6e.8xlarge",
+      "max_runtime_s": 4400,
+      "models": [
+        "gemma4_12b",
+        "qwen35_2b"
+      ],
+      "note": "Replaces half of A: same models, arguments and GPU type (one L40S 48 GB); $5.66/h, cap $6.92",
+      "outcome": "Completed 12:52 UTC; 2,368 billable s (about $3.72); fetched, 13,656 requests, served revisions match."
+    },
+    {
+      "plan_id": "A1b",
+      "job": "resume-audit-trial-20261201-125607",
+      "instance": "ml.g6e.2xlarge",
+      "max_runtime_s": 7200,
+      "models": [
+        "strands_12b_v2",
+        "gemma4_e2b"
+      ],
+      "note": "Launched 12:56 UTC to race A1 (pending 44 min on ml.g6e.4xlarge); whichever leaves Pending first runs and the other is stopped while pending. Same models, arguments and GPU type; $2.80/h, cap $5.60",
+      "outcome": "Stopped at 12:57 UTC while still pending, when A1 started; never ran, nothing billed."
+    }
+  ],
+  "launched_utc": "2026-12-01T10:16:16Z",
+  "job_scripts_sha256": {
+    "runner/aws/trial_job.sh": "905bba619083942085abc190f7c7150d90fdb2353e3ee562b2f39b22713d3886",
+    "runner/aws/sagemaker.sh": "0936f988e5c334764a26a6162e5f8faeca0710a679eb7a595d1cc350ef8132c6",
+    "runner/aws/model_server.sh": "5110b3efd2661edae370c68bcd0911d4a5337670cf9e488c720f97b0f6fc80f7"
+  }
+}

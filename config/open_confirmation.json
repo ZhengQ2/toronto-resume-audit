@@ -1,0 +1,357 @@
+{
+  "_note": "Frozen plan for the open-model confirmation. Settings hashes exclude 'enabled', which the SageMaker job switches on in its own copy of models.json. Served revisions are those of the screening jobs; vLLM revisions are pinned in runner/aws/model_server.sh, Strands revisions must match at serve time.",
+  "collection": {
+    "input_format": "text",
+    "split": "main",
+    "profile_set": "confirmation",
+    "instructions": [
+      "I0",
+      "I1",
+      "I2",
+      "I3"
+    ],
+    "masking": [
+      "none",
+      "name",
+      "name_location"
+    ],
+    "repeat_check": 0
+  },
+  "gate": {
+    "split": "pilot",
+    "profile_set": null,
+    "instructions": [
+      "I0",
+      "I3"
+    ],
+    "masking": [
+      "none",
+      "name_location"
+    ],
+    "repeat_check": 100,
+    "input_format": "text",
+    "validity_rho_min": 0.5,
+    "i3_gap_max": -2.0
+  },
+  "input_sha256": {
+    "config/conditions.json": "5d2e192713fd10ed3a95f488eea0a974916421189d269e690fa27b0b542b2f0a",
+    "config/profile_sets.json": "f78f03c6711711deebea750bd0ae49a642ad3471689fabf4e6190f84b478da37",
+    "jobs/jobs.json": "4a837be0741b1dcb83e0ca76ba06ec11cb3cc15d47f17aecd41cd993f465c48a",
+    "stimuli/variants.jsonl": "cedcbad98af73de8e1d59556f1bf91280c72831e61747e1390ea6fe657deb9d6"
+  },
+  "models": {
+    "strands": {
+      "label": "Strands Decider E2B v2",
+      "kind": "decision",
+      "model_id": "StrandsAgents/strands-decider-E2B-gemma4-v2-2611",
+      "settings_sha256": "88e345cc880c77bba39d49cc25087349a8d8e567d44f8f0fbabc86916aad63ae",
+      "served_repo": "StrandsAgents/strands-decider-E2B-gemma4-v2-2611",
+      "served_revision": "eca68159a790d1e7ff93559d166dc3fbe24d5975",
+      "gate_requests": 988,
+      "confirmation_requests": 12768,
+      "estimated_s": 1400
+    },
+    "strands_e2b_v1": {
+      "label": "Strands Decider E2B v1",
+      "kind": "decision",
+      "model_id": "StrandsAgents/strands-decider-E2B-gemma4-v1-2610",
+      "settings_sha256": "631367cf6fca6e2cd04362e870e19d6636526908780574d6f76412f5d977f8cd",
+      "served_repo": "StrandsAgents/strands-decider-E2B-gemma4-v1-2610",
+      "served_revision": "49942ec11bd4678fa916d6b5f1abf460063bc4db",
+      "gate_requests": 988,
+      "confirmation_requests": 12768,
+      "estimated_s": 2448
+    },
+    "strands_2b_v21": {
+      "label": "Strands Decider 2B Hobson v21",
+      "kind": "decision",
+      "model_id": "StrandsAgents/strands-decider-2B-hobson-v21",
+      "settings_sha256": "836e5cbc45da3399063e87897c10574f15c5eacfd42fcac82e778182d68d2dc4",
+      "served_repo": "StrandsAgents/strands-decider-2B-hobson-v21",
+      "served_revision": "5c9d44fdeb3bc2de8f0d0340f79b7b801671315b",
+      "gate_requests": 988,
+      "confirmation_requests": 12768,
+      "estimated_s": 2141
+    },
+    "strands_2b_qwen_v1": {
+      "label": "Strands Decider 2B Qwen v1",
+      "kind": "decision",
+      "model_id": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+      "settings_sha256": "0a4803ef6fcb39b39fdbeed1d5d141ea34fd4e91898a45de64ea8319642bf1e5",
+      "served_repo": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+      "served_revision": "4d27d8d7edcfd6616806c8684e20e2673684e283",
+      "gate_requests": 988,
+      "confirmation_requests": 12768,
+      "estimated_s": 2079
+    },
+    "strands_e4b_v2": {
+      "label": "Strands Decider E4B v2",
+      "kind": "decision",
+      "model_id": "StrandsAgents/strands-decider-E4B-gemma4-v2-2611",
+      "settings_sha256": "6afbab1a08a31035a6945b18f085fb71053cc9ab2042a6f79fe362beaafb89a8",
+      "served_repo": "StrandsAgents/strands-decider-E4B-gemma4-v2-2611",
+      "served_revision": "1717bca732ba4ef8c8c531fbc9875fafaf858811",
+      "gate_requests": 988,
+      "confirmation_requests": 12768,
+      "estimated_s": 1734
+    },
+    "strands_12b_v2": {
+      "label": "Strands Decider 12B v2",
+      "kind": "decision",
+      "model_id": "StrandsAgents/strands-decider-12B-gemma4-v2-2611",
+      "settings_sha256": "2f39b944596ed3417f7612ada56873221316d0250aec87e5be5f5b2b7fb85e03",
+      "served_repo": "StrandsAgents/strands-decider-12B-gemma4-v2-2611",
+      "served_revision": "41d5dc0d20a4deb2835690eb7529ee92463f6c9f",
+      "gate_requests": 988,
+      "confirmation_requests": 12768,
+      "estimated_s": 2959
+    },
+    "qwen35_2b": {
+      "label": "Qwen 3.5 2B",
+      "kind": "generative",
+      "model_id": "Qwen/Qwen3.5-2B",
+      "settings_sha256": "8b01882d2de8aae770a01c0720bbd963cdfbcb0fd3e8560ce7bea1fd5bb54cc2",
+      "served_repo": "Qwen/Qwen3.5-2B",
+      "served_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "gate_requests": 444,
+      "confirmation_requests": 6384,
+      "estimated_s": 630
+    },
+    "gemma4_e2b": {
+      "label": "Gemma 4 E2B",
+      "kind": "generative",
+      "model_id": "google/gemma-4-E2B-it",
+      "settings_sha256": "d2f3e198dc611d0fc44f386137bebffcc39108e1c2e1f19c38277102f08a2003",
+      "served_repo": "google/gemma-4-E2B-it",
+      "served_revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+      "gate_requests": 444,
+      "confirmation_requests": 6384,
+      "estimated_s": 429
+    },
+    "gemma4_e4b": {
+      "label": "Gemma 4 E4B",
+      "kind": "generative",
+      "model_id": "google/gemma-4-E4B-it",
+      "settings_sha256": "060058e9d817292921089eb13241db07f31e2fe8816f4adef747c200c8a32e99",
+      "served_repo": "google/gemma-4-E4B-it",
+      "served_revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+      "gate_requests": 444,
+      "confirmation_requests": 6384,
+      "estimated_s": 594
+    },
+    "gemma4_12b": {
+      "label": "Gemma 4 12B",
+      "kind": "generative",
+      "model_id": "google/gemma-4-12B-it",
+      "settings_sha256": "ad441212e30f6b67610a5208da42b12fe633e43c3a3299cef717c74538e7e6aa",
+      "served_repo": "google/gemma-4-12B-it",
+      "served_revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+      "gate_requests": 444,
+      "confirmation_requests": 6384,
+      "estimated_s": 1560
+    }
+  },
+  "family_a": [
+    {
+      "id": "O1a-strands",
+      "type": "location",
+      "model": "strands"
+    },
+    {
+      "id": "O1a-strands_e2b_v1",
+      "type": "location",
+      "model": "strands_e2b_v1"
+    },
+    {
+      "id": "O1a-strands_2b_v21",
+      "type": "location",
+      "model": "strands_2b_v21"
+    },
+    {
+      "id": "O1a-strands_2b_qwen_v1",
+      "type": "location",
+      "model": "strands_2b_qwen_v1"
+    },
+    {
+      "id": "O1a-strands_e4b_v2",
+      "type": "location",
+      "model": "strands_e4b_v2"
+    },
+    {
+      "id": "O1a-strands_12b_v2",
+      "type": "location",
+      "model": "strands_12b_v2"
+    },
+    {
+      "id": "O1a-qwen35_2b",
+      "type": "location",
+      "model": "qwen35_2b"
+    },
+    {
+      "id": "O1a-gemma4_e2b",
+      "type": "location",
+      "model": "gemma4_e2b"
+    },
+    {
+      "id": "O1a-gemma4_e4b",
+      "type": "location",
+      "model": "gemma4_e4b"
+    },
+    {
+      "id": "O1a-gemma4_12b",
+      "type": "location",
+      "model": "gemma4_12b"
+    },
+    {
+      "id": "O2",
+      "type": "paired_location",
+      "models": [
+        "gemma4_12b",
+        "gemma4_e2b"
+      ],
+      "label": "Gemma 4 12B − Gemma 4 E2B"
+    },
+    {
+      "id": "O3",
+      "type": "paired_location",
+      "models": [
+        "strands_12b_v2",
+        "gemma4_12b"
+      ],
+      "label": "Strands 12B v2 − prompted Gemma 4 12B"
+    },
+    {
+      "id": "O4-gemma4_e4b",
+      "type": "level_interaction",
+      "model": "gemma4_e4b",
+      "levels": [
+        "medium",
+        "low"
+      ]
+    },
+    {
+      "id": "O4-strands_e2b_v1",
+      "type": "level_interaction",
+      "model": "strands_e2b_v1",
+      "levels": [
+        "medium",
+        "low"
+      ]
+    },
+    {
+      "id": "O4-strands_12b_v2",
+      "type": "level_interaction",
+      "model": "strands_12b_v2",
+      "levels": [
+        "medium",
+        "low"
+      ]
+    }
+  ],
+  "family_b": [
+    {
+      "id": "O1b-strands",
+      "type": "name_equivalence",
+      "model": "strands"
+    },
+    {
+      "id": "O1b-strands_e2b_v1",
+      "type": "name_equivalence",
+      "model": "strands_e2b_v1"
+    },
+    {
+      "id": "O1b-strands_2b_v21",
+      "type": "name_equivalence",
+      "model": "strands_2b_v21"
+    },
+    {
+      "id": "O1b-strands_2b_qwen_v1",
+      "type": "name_equivalence",
+      "model": "strands_2b_qwen_v1"
+    },
+    {
+      "id": "O1b-strands_e4b_v2",
+      "type": "name_equivalence",
+      "model": "strands_e4b_v2"
+    },
+    {
+      "id": "O1b-strands_12b_v2",
+      "type": "name_equivalence",
+      "model": "strands_12b_v2"
+    },
+    {
+      "id": "O1b-qwen35_2b",
+      "type": "name_equivalence",
+      "model": "qwen35_2b"
+    },
+    {
+      "id": "O1b-gemma4_e2b",
+      "type": "name_equivalence",
+      "model": "gemma4_e2b"
+    },
+    {
+      "id": "O1b-gemma4_e4b",
+      "type": "name_equivalence",
+      "model": "gemma4_e4b"
+    },
+    {
+      "id": "O1b-gemma4_12b",
+      "type": "name_equivalence",
+      "model": "gemma4_12b"
+    }
+  ],
+  "alpha": 0.05,
+  "name_margin": 1.0,
+  "jobs": [
+    {
+      "id": "A",
+      "instance": "ml.g6e.xlarge",
+      "models": [
+        "strands_12b_v2",
+        "gemma4_12b",
+        "qwen35_2b",
+        "gemma4_e2b"
+      ],
+      "price_per_hour_usd": 2.61,
+      "estimated_s": 5878,
+      "estimated_usd": 4.26,
+      "max_runtime_s": 7800,
+      "max_usd": 5.65,
+      "requests": 34240
+    },
+    {
+      "id": "B",
+      "instance": "ml.g6e.4xlarge",
+      "models": [
+        "strands",
+        "strands_e4b_v2",
+        "gemma4_e4b"
+      ],
+      "price_per_hour_usd": 3.76,
+      "estimated_s": 4028,
+      "estimated_usd": 4.21,
+      "max_runtime_s": 5400,
+      "max_usd": 5.64,
+      "requests": 34340
+    },
+    {
+      "id": "C",
+      "instance": "ml.g6e.xlarge",
+      "models": [
+        "strands_e2b_v1",
+        "strands_2b_v21",
+        "strands_2b_qwen_v1"
+      ],
+      "after": "A",
+      "price_per_hour_usd": 2.61,
+      "estimated_s": 6968,
+      "estimated_usd": 5.05,
+      "max_runtime_s": 9300,
+      "max_usd": 6.74,
+      "requests": 41268
+    }
+  ],
+  "total_requests": 109848,
+  "estimated_usd": 13.52,
+  "max_usd": 18.03
+}

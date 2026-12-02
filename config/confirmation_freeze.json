@@ -1,0 +1,21 @@
+{
+  "_note": "Written after the pre-registration commit and before the first held-out request. Each hash is of the file as committed.",
+  "commit": "51c2de3d0e080cb4cdb59b59860021ea3565eced",
+  "written_utc": "2026-12-01T09:36:18Z",
+  "sha256": {
+    "analysis/deep_test_preregistration.md": "9b30fb3ba8e250e97c6ebe0b7c5dcc56a83615ce0a561683c274857c0b232172",
+    "config/confirmation_batches.json": "d37a5c8f6393564a8d0c31f9a901e24b1aaa58d9254f9c0a5f451ed5b0f8e05b",
+    "config/profile_sets.json": "f78f03c6711711deebea750bd0ae49a642ad3471689fabf4e6190f84b478da37",
+    "runner/deep_test.py": "2e8b398881e3584e5dcac7ca73bbac689ca04cd81b609ca34f4bc3489f578334",
+    "runner/run_pilot.py": "034e62b0f152532812f07058b518c8f7e60c1c2be39447cdbeba82620d4401ca",
+    "runner/common.py": "aa5c68e1085717e36f41e33f7bc3e4bd271905e575e9d328f884d4a73a283699",
+    "runner/adapters.py": "e34d08418e69f5e2171202ad6624692bbc0cf8d0249420dffbd498ffbbfc00f2",
+    "runner/parse_results.py": "a9097caf977ab930366f1d8219680b7a9de6b4d79d5535d5dc03795cc04ace90",
+    "runner/models.json": "61d4a881bae7551577ee070fe1c6bc84d17504386bbc645491a78aa3100bc7c6",
+    "config/conditions.json": "5d2e192713fd10ed3a95f488eea0a974916421189d269e690fa27b0b542b2f0a",
+    "jobs/jobs.json": "4a837be0741b1dcb83e0ca76ba06ec11cb3cc15d47f17aecd41cd993f465c48a",
+    "stimuli/variants.jsonl": "cedcbad98af73de8e1d59556f1bf91280c72831e61747e1390ea6fe657deb9d6"
+  },
+  "held_out_requests_sent_before_freeze": 0,
+  "working_tree_matches_commit": true
+}

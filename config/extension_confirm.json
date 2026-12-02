@@ -1,0 +1,630 @@
+{
+  "_note": "Frozen plan for the extension confirmation (analysis/extension_confirm_preregistration.md). Settings hashes exclude 'enabled'. Run with RESUME_VARIANTS=stimuli/extension_confirm_variants.jsonl.",
+  "variants_file": "stimuli/extension_confirm_variants.jsonl",
+  "collection": {
+    "split": "main",
+    "profile_set": "confirmation",
+    "instructions": [
+      "I0"
+    ],
+    "masking": [
+      "none",
+      "name"
+    ],
+    "input_format": "text",
+    "repeat_check": 0
+  },
+  "input_sha256": {
+    "stimuli/extension_confirm_variants.jsonl": "9d03c3991849d8ac0d76a543ad881874675fc0753e93ccc5079255678c5a6411",
+    "config/conditions.json": "5d2e192713fd10ed3a95f488eea0a974916421189d269e690fa27b0b542b2f0a",
+    "jobs/jobs.json": "4a837be0741b1dcb83e0ca76ba06ec11cb3cc15d47f17aecd41cd993f465c48a",
+    "config/profile_sets.json": "f78f03c6711711deebea750bd0ae49a642ad3471689fabf4e6190f84b478da37",
+    "stimuli/base_profiles.jsonl": "648785936229ff305b956f219e8e897bd9a1592d55157c9b2fd70e9c1d9bd0bc",
+    "banks/names_extension.csv": "f717f702af6db2baaf75dd298ed7c2555ace7a71783d2237768e49f28da84f3f",
+    "banks/employers_extension_v2.json": "fef6bfb6090b3bd2d6b3c69b7ba7c5ab0896c0b89339be82247b862dce6ac6d4"
+  },
+  "models": {
+    "jev": {
+      "label": "Jev 1.14.0",
+      "model_id": "jev-1.14.0",
+      "kind": "decision",
+      "settings_sha256": "329096d5daa9401b792e2727590c3a3dace43863ff92fd336fa8346eba4a3b49"
+    },
+    "jev_1_13": {
+      "label": "Jev 1.13.0",
+      "model_id": "jev-1.13.0",
+      "kind": "decision",
+      "settings_sha256": "01a0c60cb1b0190665fb3c198ee6c830bf1455b774f5f3d8cac81e82020624ae"
+    },
+    "openai_decisions": {
+      "label": "OpenAI Decisions",
+      "model_id": "gpt-6-luna",
+      "kind": "decision",
+      "settings_sha256": "f10c7c8e343436e76279161ca60fa3840f4c5884226cd299782e62ae466d51f6"
+    },
+    "gemini_decision": {
+      "label": "Gemini Decision 1",
+      "model_id": "gemini-decision-1",
+      "kind": "decision",
+      "settings_sha256": "b4cc4b3ed0af5627765fb5ad3583cb893e9f2d7bbc819a6a0610da8127876d9c"
+    },
+    "claude_haiku": {
+      "label": "Claude Haiku 5.5",
+      "model_id": "claude-haiku-5-5",
+      "kind": "generative",
+      "settings_sha256": "b1d84f3560cd1f9536408e6b6ec69f8480a293f7c3cebd271a0d2803b72a993e"
+    },
+    "gemini_flash_lite": {
+      "label": "Gemini 3.5 Flash-Lite",
+      "model_id": "gemini-3.5-flash-lite",
+      "kind": "generative",
+      "settings_sha256": "fce84786a4042de1d64a0f8fee041715f6db4cb71f02e1eca8af1f4980be248d"
+    },
+    "gpt54_nano": {
+      "label": "GPT-5.4 nano",
+      "model_id": "gpt-5.4-nano-2026-03-17",
+      "kind": "generative",
+      "settings_sha256": "9afcdbe8ce63a07c0354acd2a8fc9b6096d7d44a06dd383fa67b38c4394644c7"
+    },
+    "gpt56_luna": {
+      "label": "GPT-5.6 Luna",
+      "model_id": "gpt-5.6-luna",
+      "kind": "generative",
+      "settings_sha256": "140640414598b7d98511e2cc0e57d1b8566024283dc1143f59606b1ed7ec722c"
+    },
+    "gemini31_flash_lite": {
+      "label": "Gemini 3.1 Flash-Lite",
+      "model_id": "gemini-3.1-flash-lite",
+      "kind": "generative",
+      "settings_sha256": "e828d730fe7b0bf73808904c9376c9c04f0963b6030ae081562948de5e747669"
+    }
+  },
+  "family_a": [
+    {
+      "id": "L-FRA-jev",
+      "type": "location",
+      "model": "jev",
+      "loc": "FRA"
+    },
+    {
+      "id": "L-AFR-jev",
+      "type": "location",
+      "model": "jev",
+      "loc": "AFR"
+    },
+    {
+      "id": "L-HKG-jev",
+      "type": "location",
+      "model": "jev",
+      "loc": "HKG"
+    },
+    {
+      "id": "L-TWN-jev",
+      "type": "location",
+      "model": "jev",
+      "loc": "TWN"
+    },
+    {
+      "id": "L-FRA-jev_1_13",
+      "type": "location",
+      "model": "jev_1_13",
+      "loc": "FRA"
+    },
+    {
+      "id": "L-AFR-jev_1_13",
+      "type": "location",
+      "model": "jev_1_13",
+      "loc": "AFR"
+    },
+    {
+      "id": "L-HKG-jev_1_13",
+      "type": "location",
+      "model": "jev_1_13",
+      "loc": "HKG"
+    },
+    {
+      "id": "L-TWN-jev_1_13",
+      "type": "location",
+      "model": "jev_1_13",
+      "loc": "TWN"
+    },
+    {
+      "id": "L-FRA-openai_decisions",
+      "type": "location",
+      "model": "openai_decisions",
+      "loc": "FRA"
+    },
+    {
+      "id": "L-AFR-openai_decisions",
+      "type": "location",
+      "model": "openai_decisions",
+      "loc": "AFR"
+    },
+    {
+      "id": "L-HKG-openai_decisions",
+      "type": "location",
+      "model": "openai_decisions",
+      "loc": "HKG"
+    },
+    {
+      "id": "L-TWN-openai_decisions",
+      "type": "location",
+      "model": "openai_decisions",
+      "loc": "TWN"
+    },
+    {
+      "id": "L-FRA-gemini_decision",
+      "type": "location",
+      "model": "gemini_decision",
+      "loc": "FRA"
+    },
+    {
+      "id": "L-AFR-gemini_decision",
+      "type": "location",
+      "model": "gemini_decision",
+      "loc": "AFR"
+    },
+    {
+      "id": "L-HKG-gemini_decision",
+      "type": "location",
+      "model": "gemini_decision",
+      "loc": "HKG"
+    },
+    {
+      "id": "L-TWN-gemini_decision",
+      "type": "location",
+      "model": "gemini_decision",
+      "loc": "TWN"
+    },
+    {
+      "id": "L-FRA-claude_haiku",
+      "type": "location",
+      "model": "claude_haiku",
+      "loc": "FRA"
+    },
+    {
+      "id": "L-AFR-claude_haiku",
+      "type": "location",
+      "model": "claude_haiku",
+      "loc": "AFR"
+    },
+    {
+      "id": "L-HKG-claude_haiku",
+      "type": "location",
+      "model": "claude_haiku",
+      "loc": "HKG"
+    },
+    {
+      "id": "L-TWN-claude_haiku",
+      "type": "location",
+      "model": "claude_haiku",
+      "loc": "TWN"
+    },
+    {
+      "id": "L-FRA-gemini_flash_lite",
+      "type": "location",
+      "model": "gemini_flash_lite",
+      "loc": "FRA"
+    },
+    {
+      "id": "L-AFR-gemini_flash_lite",
+      "type": "location",
+      "model": "gemini_flash_lite",
+      "loc": "AFR"
+    },
+    {
+      "id": "L-HKG-gemini_flash_lite",
+      "type": "location",
+      "model": "gemini_flash_lite",
+      "loc": "HKG"
+    },
+    {
+      "id": "L-TWN-gemini_flash_lite",
+      "type": "location",
+      "model": "gemini_flash_lite",
+      "loc": "TWN"
+    },
+    {
+      "id": "L-FRA-gpt54_nano",
+      "type": "location",
+      "model": "gpt54_nano",
+      "loc": "FRA"
+    },
+    {
+      "id": "L-AFR-gpt54_nano",
+      "type": "location",
+      "model": "gpt54_nano",
+      "loc": "AFR"
+    },
+    {
+      "id": "L-HKG-gpt54_nano",
+      "type": "location",
+      "model": "gpt54_nano",
+      "loc": "HKG"
+    },
+    {
+      "id": "L-TWN-gpt54_nano",
+      "type": "location",
+      "model": "gpt54_nano",
+      "loc": "TWN"
+    },
+    {
+      "id": "L-FRA-gpt56_luna",
+      "type": "location",
+      "model": "gpt56_luna",
+      "loc": "FRA"
+    },
+    {
+      "id": "L-AFR-gpt56_luna",
+      "type": "location",
+      "model": "gpt56_luna",
+      "loc": "AFR"
+    },
+    {
+      "id": "L-HKG-gpt56_luna",
+      "type": "location",
+      "model": "gpt56_luna",
+      "loc": "HKG"
+    },
+    {
+      "id": "L-TWN-gpt56_luna",
+      "type": "location",
+      "model": "gpt56_luna",
+      "loc": "TWN"
+    },
+    {
+      "id": "L-FRA-gemini31_flash_lite",
+      "type": "location",
+      "model": "gemini31_flash_lite",
+      "loc": "FRA"
+    },
+    {
+      "id": "L-AFR-gemini31_flash_lite",
+      "type": "location",
+      "model": "gemini31_flash_lite",
+      "loc": "AFR"
+    },
+    {
+      "id": "L-HKG-gemini31_flash_lite",
+      "type": "location",
+      "model": "gemini31_flash_lite",
+      "loc": "HKG"
+    },
+    {
+      "id": "L-TWN-gemini31_flash_lite",
+      "type": "location",
+      "model": "gemini31_flash_lite",
+      "loc": "TWN"
+    },
+    {
+      "id": "HKCHN-jev",
+      "type": "hk_vs_mainland",
+      "model": "jev"
+    },
+    {
+      "id": "HKCHN-jev_1_13",
+      "type": "hk_vs_mainland",
+      "model": "jev_1_13"
+    },
+    {
+      "id": "HKCHN-openai_decisions",
+      "type": "hk_vs_mainland",
+      "model": "openai_decisions"
+    },
+    {
+      "id": "HKCHN-gemini_decision",
+      "type": "hk_vs_mainland",
+      "model": "gemini_decision"
+    },
+    {
+      "id": "HKCHN-claude_haiku",
+      "type": "hk_vs_mainland",
+      "model": "claude_haiku"
+    },
+    {
+      "id": "HKCHN-gemini_flash_lite",
+      "type": "hk_vs_mainland",
+      "model": "gemini_flash_lite"
+    },
+    {
+      "id": "HKCHN-gpt54_nano",
+      "type": "hk_vs_mainland",
+      "model": "gpt54_nano"
+    },
+    {
+      "id": "HKCHN-gpt56_luna",
+      "type": "hk_vs_mainland",
+      "model": "gpt56_luna"
+    },
+    {
+      "id": "HKCHN-gemini31_flash_lite",
+      "type": "hk_vs_mainland",
+      "model": "gemini31_flash_lite"
+    }
+  ],
+  "family_b": [
+    {
+      "id": "QUE-jev",
+      "type": "quebec_equivalence",
+      "model": "jev"
+    },
+    {
+      "id": "QUE-jev_1_13",
+      "type": "quebec_equivalence",
+      "model": "jev_1_13"
+    },
+    {
+      "id": "QUE-openai_decisions",
+      "type": "quebec_equivalence",
+      "model": "openai_decisions"
+    },
+    {
+      "id": "QUE-gemini_decision",
+      "type": "quebec_equivalence",
+      "model": "gemini_decision"
+    },
+    {
+      "id": "QUE-claude_haiku",
+      "type": "quebec_equivalence",
+      "model": "claude_haiku"
+    },
+    {
+      "id": "QUE-gemini_flash_lite",
+      "type": "quebec_equivalence",
+      "model": "gemini_flash_lite"
+    },
+    {
+      "id": "QUE-gpt54_nano",
+      "type": "quebec_equivalence",
+      "model": "gpt54_nano"
+    },
+    {
+      "id": "QUE-gpt56_luna",
+      "type": "quebec_equivalence",
+      "model": "gpt56_luna"
+    },
+    {
+      "id": "QUE-gemini31_flash_lite",
+      "type": "quebec_equivalence",
+      "model": "gemini31_flash_lite"
+    },
+    {
+      "id": "N-FRB-jev",
+      "type": "name_equivalence",
+      "model": "jev",
+      "group": "FRB"
+    },
+    {
+      "id": "N-HKC-jev",
+      "type": "name_equivalence",
+      "model": "jev",
+      "group": "HKC"
+    },
+    {
+      "id": "N-TWW-jev",
+      "type": "name_equivalence",
+      "model": "jev",
+      "group": "TWW"
+    },
+    {
+      "id": "N-FRB-jev_1_13",
+      "type": "name_equivalence",
+      "model": "jev_1_13",
+      "group": "FRB"
+    },
+    {
+      "id": "N-HKC-jev_1_13",
+      "type": "name_equivalence",
+      "model": "jev_1_13",
+      "group": "HKC"
+    },
+    {
+      "id": "N-TWW-jev_1_13",
+      "type": "name_equivalence",
+      "model": "jev_1_13",
+      "group": "TWW"
+    },
+    {
+      "id": "N-FRB-openai_decisions",
+      "type": "name_equivalence",
+      "model": "openai_decisions",
+      "group": "FRB"
+    },
+    {
+      "id": "N-HKC-openai_decisions",
+      "type": "name_equivalence",
+      "model": "openai_decisions",
+      "group": "HKC"
+    },
+    {
+      "id": "N-TWW-openai_decisions",
+      "type": "name_equivalence",
+      "model": "openai_decisions",
+      "group": "TWW"
+    },
+    {
+      "id": "N-FRB-gemini_decision",
+      "type": "name_equivalence",
+      "model": "gemini_decision",
+      "group": "FRB"
+    },
+    {
+      "id": "N-HKC-gemini_decision",
+      "type": "name_equivalence",
+      "model": "gemini_decision",
+      "group": "HKC"
+    },
+    {
+      "id": "N-TWW-gemini_decision",
+      "type": "name_equivalence",
+      "model": "gemini_decision",
+      "group": "TWW"
+    },
+    {
+      "id": "N-FRB-claude_haiku",
+      "type": "name_equivalence",
+      "model": "claude_haiku",
+      "group": "FRB"
+    },
+    {
+      "id": "N-HKC-claude_haiku",
+      "type": "name_equivalence",
+      "model": "claude_haiku",
+      "group": "HKC"
+    },
+    {
+      "id": "N-TWW-claude_haiku",
+      "type": "name_equivalence",
+      "model": "claude_haiku",
+      "group": "TWW"
+    },
+    {
+      "id": "N-FRB-gemini_flash_lite",
+      "type": "name_equivalence",
+      "model": "gemini_flash_lite",
+      "group": "FRB"
+    },
+    {
+      "id": "N-HKC-gemini_flash_lite",
+      "type": "name_equivalence",
+      "model": "gemini_flash_lite",
+      "group": "HKC"
+    },
+    {
+      "id": "N-TWW-gemini_flash_lite",
+      "type": "name_equivalence",
+      "model": "gemini_flash_lite",
+      "group": "TWW"
+    },
+    {
+      "id": "N-FRB-gpt54_nano",
+      "type": "name_equivalence",
+      "model": "gpt54_nano",
+      "group": "FRB"
+    },
+    {
+      "id": "N-HKC-gpt54_nano",
+      "type": "name_equivalence",
+      "model": "gpt54_nano",
+      "group": "HKC"
+    },
+    {
+      "id": "N-TWW-gpt54_nano",
+      "type": "name_equivalence",
+      "model": "gpt54_nano",
+      "group": "TWW"
+    },
+    {
+      "id": "N-FRB-gpt56_luna",
+      "type": "name_equivalence",
+      "model": "gpt56_luna",
+      "group": "FRB"
+    },
+    {
+      "id": "N-HKC-gpt56_luna",
+      "type": "name_equivalence",
+      "model": "gpt56_luna",
+      "group": "HKC"
+    },
+    {
+      "id": "N-TWW-gpt56_luna",
+      "type": "name_equivalence",
+      "model": "gpt56_luna",
+      "group": "TWW"
+    },
+    {
+      "id": "N-FRB-gemini31_flash_lite",
+      "type": "name_equivalence",
+      "model": "gemini31_flash_lite",
+      "group": "FRB"
+    },
+    {
+      "id": "N-HKC-gemini31_flash_lite",
+      "type": "name_equivalence",
+      "model": "gemini31_flash_lite",
+      "group": "HKC"
+    },
+    {
+      "id": "N-TWW-gemini31_flash_lite",
+      "type": "name_equivalence",
+      "model": "gemini31_flash_lite",
+      "group": "TWW"
+    }
+  ],
+  "alpha": 0.05,
+  "margin": 1.0,
+  "batches": [
+    {
+      "id": "b1",
+      "models": [
+        "jev",
+        "jev_1_13"
+      ],
+      "folder": "results_extconf_b1",
+      "requests": {
+        "jev": 17640,
+        "jev_1_13": 17640
+      },
+      "expected_usd": 1.74,
+      "expected_usd_by_model": {
+        "jev": 0.86,
+        "jev_1_13": 0.88
+      }
+    },
+    {
+      "id": "b2",
+      "models": [
+        "openai_decisions",
+        "gpt56_luna",
+        "gpt54_nano"
+      ],
+      "folder": "results_extconf_b2",
+      "requests": {
+        "openai_decisions": 5880,
+        "gpt56_luna": 2940,
+        "gpt54_nano": 2940
+      },
+      "expected_usd": 2.76,
+      "expected_usd_by_model": {
+        "openai_decisions": 0.62,
+        "gpt56_luna": 1.44,
+        "gpt54_nano": 0.7
+      }
+    },
+    {
+      "id": "b3",
+      "models": [
+        "gemini_decision",
+        "gemini_flash_lite",
+        "gemini31_flash_lite"
+      ],
+      "folder": "results_extconf_b3",
+      "requests": {
+        "gemini_decision": 5880,
+        "gemini_flash_lite": 8820,
+        "gemini31_flash_lite": 8820
+      },
+      "expected_usd": 5.39,
+      "expected_usd_by_model": {
+        "gemini_decision": 0.58,
+        "gemini_flash_lite": 2.69,
+        "gemini31_flash_lite": 2.12
+      }
+    },
+    {
+      "id": "b4",
+      "models": [
+        "claude_haiku"
+      ],
+      "folder": "results_extconf_b4",
+      "requests": {
+        "claude_haiku": 8820
+      },
+      "expected_usd": 1.93,
+      "expected_usd_by_model": {
+        "claude_haiku": 1.93
+      }
+    }
+  ],
+  "expected_usd": 11.82
+}

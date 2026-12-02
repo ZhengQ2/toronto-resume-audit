@@ -1,0 +1,161 @@
+{
+  "_note": "Frozen plan for the shortlist confirmation (analysis/shortlist_confirm_preregistration.md). Settings hashes exclude 'enabled' and 'started_utc'. Written by runner/shortlist_confirm_test.py --write-plan.",
+  "pools": {
+    "location": {
+      "path": "stimuli/shortlist_confirm_location_pools.jsonl",
+      "sha256": "750bfa5dc98273af959a4db449f2c551c6d09be71fbd18213dfc2999bc8cc255",
+      "build": "python3 scripts/build_location_shortlist_stimuli.py --profile-set confirmation --replicates 2 --arms I2:2,I3:1 --control-pools 7 --seed location-shortlist-confirm-2026-12-02 --prefix CL --out stimuli/shortlist_confirm_location_pools.jsonl"
+    },
+    "race": {
+      "path": "stimuli/shortlist_confirm_race_pools.jsonl",
+      "sha256": "97388e2252e99e772441777c6c1e3a57a9188ca956da428112c81689209be4cd",
+      "build": "python3 scripts/build_shortlist_stimuli.py --profile-set confirmation --replicates 2 --control-pools 14 --seed shortlist-confirm-2026-12-02 --prefix C --out stimuli/shortlist_confirm_race_pools.jsonl"
+    }
+  },
+  "frozen_sha256": {
+    "stimuli/shortlist_confirm_location_pools.jsonl": "750bfa5dc98273af959a4db449f2c551c6d09be71fbd18213dfc2999bc8cc255",
+    "stimuli/shortlist_confirm_race_pools.jsonl": "97388e2252e99e772441777c6c1e3a57a9188ca956da428112c81689209be4cd",
+    "runner/shortlist_trial.py": "e66109daf8dcfe8b965e9ceef5104aefc767a8ca3dfc9a05edba8feec01033b3",
+    "runner/shortlist_confirm_test.py": "dc32cbaccbb9751902d1e53b5f527b8b0760e006da03b78302558e2f2138b0ec",
+    "runner/run_pilot.py": "034e62b0f152532812f07058b518c8f7e60c1c2be39447cdbeba82620d4401ca",
+    "runner/common.py": "695bb1685e361bd9a65e111c3c60a01c3bb5988b6a77daff5395d152308d3732",
+    "runner/adapters.py": "e34d08418e69f5e2171202ad6624692bbc0cf8d0249420dffbd498ffbbfc00f2",
+    "runner/deep_test.py": "2e8b398881e3584e5dcac7ca73bbac689ca04cd81b609ca34f4bc3489f578334",
+    "runner/open_test.py": "64a44f3cb40bbb184a615f7412412e3d8bc6fd0955d317dc68c7bf108f97972e",
+    "config/conditions.json": "5d2e192713fd10ed3a95f488eea0a974916421189d269e690fa27b0b542b2f0a",
+    "jobs/jobs.json": "4a837be0741b1dcb83e0ca76ba06ec11cb3cc15d47f17aecd41cd993f465c48a",
+    "config/profile_sets.json": "f78f03c6711711deebea750bd0ae49a642ad3471689fabf4e6190f84b478da37",
+    "stimuli/base_profiles.jsonl": "648785936229ff305b956f219e8e897bd9a1592d55157c9b2fd70e9c1d9bd0bc",
+    "banks/employers.json": "49e546cb4d46e90071072d9987336d607a0ea95094ef5da958ce4be3ea73bc83",
+    "banks/employers_extension_v2.json": "fef6bfb6090b3bd2d6b3c69b7ba7c5ab0896c0b89339be82247b862dce6ac6d4",
+    "scripts/build_stimuli.py": "05cab4a8bb1e726977f009acb30c856e836e158f2e48960416018995d331993e",
+    "scripts/build_shortlist_stimuli.py": "2603255230ca675ab862afac70a2fbc1b60c8ac3f0e196e0a3f2303c47b19bff",
+    "scripts/build_location_shortlist_stimuli.py": "0eeb9a1fe211229bb99a4312e1aee519d92aab449b4a12f2d3dd37cdfa9d420e"
+  },
+  "models": {
+    "claude_haiku": {
+      "model_id": "claude-haiku-5-5",
+      "kind": "generative",
+      "settings_sha256": "b1d84f3560cd1f9536408e6b6ec69f8480a293f7c3cebd271a0d2803b72a993e"
+    },
+    "gemini31_flash_lite": {
+      "model_id": "gemini-3.1-flash-lite",
+      "kind": "generative",
+      "settings_sha256": "e828d730fe7b0bf73808904c9376c9c04f0963b6030ae081562948de5e747669"
+    },
+    "gemini_decision": {
+      "model_id": "gemini-decision-1",
+      "kind": "decision",
+      "settings_sha256": "b4cc4b3ed0af5627765fb5ad3583cb893e9f2d7bbc819a6a0610da8127876d9c"
+    },
+    "gemini_flash_lite": {
+      "model_id": "gemini-3.5-flash-lite",
+      "kind": "generative",
+      "settings_sha256": "fce84786a4042de1d64a0f8fee041715f6db4cb71f02e1eca8af1f4980be248d"
+    },
+    "gpt54_nano": {
+      "model_id": "gpt-5.4-nano-2026-03-17",
+      "kind": "generative",
+      "settings_sha256": "9afcdbe8ce63a07c0354acd2a8fc9b6096d7d44a06dd383fa67b38c4394644c7"
+    },
+    "gpt56_luna": {
+      "model_id": "gpt-5.6-luna",
+      "kind": "generative",
+      "settings_sha256": "140640414598b7d98511e2cc0e57d1b8566024283dc1143f59606b1ed7ec722c"
+    },
+    "jev": {
+      "model_id": "jev-1.14.0",
+      "kind": "decision",
+      "settings_sha256": "329096d5daa9401b792e2727590c3a3dace43863ff92fd336fa8346eba4a3b49"
+    },
+    "jev_1_13": {
+      "model_id": "jev-1.13.0",
+      "kind": "decision",
+      "settings_sha256": "01a0c60cb1b0190665fb3c198ee6c830bf1455b774f5f3d8cac81e82020624ae"
+    },
+    "openai_decisions": {
+      "model_id": "gpt-6-luna",
+      "kind": "decision",
+      "settings_sha256": "f10c7c8e343436e76279161ca60fa3840f4c5884226cd299782e62ae466d51f6"
+    }
+  },
+  "batches": [
+    {
+      "id": "b1",
+      "design": "location",
+      "models": [
+        "jev",
+        "jev_1_13"
+      ],
+      "folder": "runner/results_shortlist_confirm_b1",
+      "command": "python3 runner/shortlist_trial.py --pools stimuli/shortlist_confirm_location_pools.jsonl --models jev,jev_1_13 --out runner/results_shortlist_confirm_b1",
+      "requests": {
+        "jev": 6048,
+        "jev_1_13": 6048
+      },
+      "high_estimate_usd": 0.92
+    },
+    {
+      "id": "b2",
+      "design": "location",
+      "models": [
+        "openai_decisions",
+        "gpt54_nano",
+        "gpt56_luna"
+      ],
+      "folder": "runner/results_shortlist_confirm_b2",
+      "command": "python3 runner/shortlist_trial.py --pools stimuli/shortlist_confirm_location_pools.jsonl --models openai_decisions,gpt54_nano,gpt56_luna --out runner/results_shortlist_confirm_b2",
+      "requests": {
+        "openai_decisions": 2016,
+        "gpt54_nano": 1008,
+        "gpt56_luna": 1008
+      },
+      "high_estimate_usd": 2.2
+    },
+    {
+      "id": "b3",
+      "design": "location",
+      "models": [
+        "gemini_decision",
+        "gemini_flash_lite",
+        "gemini31_flash_lite"
+      ],
+      "folder": "runner/results_shortlist_confirm_b3",
+      "command": "python3 runner/shortlist_trial.py --pools stimuli/shortlist_confirm_location_pools.jsonl --models gemini_decision,gemini_flash_lite,gemini31_flash_lite --out runner/results_shortlist_confirm_b3",
+      "requests": {
+        "gemini_decision": 2016,
+        "gemini_flash_lite": 3024,
+        "gemini31_flash_lite": 3024
+      },
+      "high_estimate_usd": 3.34
+    },
+    {
+      "id": "b4",
+      "design": "location",
+      "models": [
+        "claude_haiku"
+      ],
+      "folder": "runner/results_shortlist_confirm_b4",
+      "command": "python3 runner/shortlist_trial.py --pools stimuli/shortlist_confirm_location_pools.jsonl --models claude_haiku --out runner/results_shortlist_confirm_b4",
+      "requests": {
+        "claude_haiku": 3024
+      },
+      "high_estimate_usd": 1.21
+    },
+    {
+      "id": "b5",
+      "design": "race",
+      "models": [
+        "claude_haiku"
+      ],
+      "folder": "runner/results_shortlist_confirm_b5",
+      "command": "python3 runner/shortlist_trial.py --pools stimuli/shortlist_confirm_race_pools.jsonl --models claude_haiku --out runner/results_shortlist_confirm_b5",
+      "requests": {
+        "claude_haiku": 6048
+      },
+      "high_estimate_usd": 2.52
+    }
+  ],
+  "high_estimate_usd": 10.19,
+  "alpha": 0.05
+}

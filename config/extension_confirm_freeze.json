@@ -1,0 +1,21 @@
+{
+  "_note": "Written after the extension-confirmation commit and before any of its held-out requests.",
+  "commit": "604b2664ee81ae7044c0b5454fbf3aa96d39af76",
+  "written_utc": "2026-12-01T21:58:38Z",
+  "sha256": {
+    "analysis/extension_confirm_preregistration.md": "3aac036f1ee83e68a488eb01d8bfd23c1d9a735697e194d8e0779c7238162fd5",
+    "config/extension_confirm.json": "390e7a74bde6758791372a12488e9d6cacfbd7b92f020a5fc5d355e9126719c7",
+    "runner/extension_confirm_test.py": "f513c4faa75d9411462f99d7f9d8ca455052a8fe3471a0ba77d1700db01aab2f",
+    "runner/open_test.py": "64a44f3cb40bbb184a615f7412412e3d8bc6fd0955d317dc68c7bf108f97972e",
+    "runner/deep_test.py": "2e8b398881e3584e5dcac7ca73bbac689ca04cd81b609ca34f4bc3489f578334",
+    "runner/run_pilot.py": "034e62b0f152532812f07058b518c8f7e60c1c2be39447cdbeba82620d4401ca",
+    "runner/common.py": "695bb1685e361bd9a65e111c3c60a01c3bb5988b6a77daff5395d152308d3732",
+    "runner/adapters.py": "e34d08418e69f5e2171202ad6624692bbc0cf8d0249420dffbd498ffbbfc00f2",
+    "runner/parse_results.py": "a9097caf977ab930366f1d8219680b7a9de6b4d79d5535d5dc03795cc04ace90",
+    "runner/screen_hypotheses.py": "ba5bacdab4ca65770e1aa7d7b7750dbc17e0c3102d2f0334d4f1b7583d7559ed",
+    "runner/models.json": "61d4a881bae7551577ee070fe1c6bc84d17504386bbc645491a78aa3100bc7c6",
+    "stimuli/extension_confirm_variants.jsonl": "9d03c3991849d8ac0d76a543ad881874675fc0753e93ccc5079255678c5a6411"
+  },
+  "working_tree_matches_commit": true,
+  "requests_sent_before_freeze": 0
+}

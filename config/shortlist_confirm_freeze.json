@@ -1,0 +1,27 @@
+{
+  "_note": "Freeze record for the shortlist confirmation, written after the freeze commit and before any held-out request.",
+  "commit": "511fab3cb5ce9cdf5e3517537e0acda68b430223",
+  "written_utc": "2026-12-02T02:01:18+00:00",
+  "plan_sha256": "a07ba8854573b476d875fb6c6330a0230d71a8fb7edaf77d9d4a736931d0ac60",
+  "frozen_sha256": {
+    "stimuli/shortlist_confirm_location_pools.jsonl": "750bfa5dc98273af959a4db449f2c551c6d09be71fbd18213dfc2999bc8cc255",
+    "stimuli/shortlist_confirm_race_pools.jsonl": "97388e2252e99e772441777c6c1e3a57a9188ca956da428112c81689209be4cd",
+    "runner/shortlist_trial.py": "e66109daf8dcfe8b965e9ceef5104aefc767a8ca3dfc9a05edba8feec01033b3",
+    "runner/shortlist_confirm_test.py": "dc32cbaccbb9751902d1e53b5f527b8b0760e006da03b78302558e2f2138b0ec",
+    "runner/run_pilot.py": "034e62b0f152532812f07058b518c8f7e60c1c2be39447cdbeba82620d4401ca",
+    "runner/common.py": "695bb1685e361bd9a65e111c3c60a01c3bb5988b6a77daff5395d152308d3732",
+    "runner/adapters.py": "e34d08418e69f5e2171202ad6624692bbc0cf8d0249420dffbd498ffbbfc00f2",
+    "runner/deep_test.py": "2e8b398881e3584e5dcac7ca73bbac689ca04cd81b609ca34f4bc3489f578334",
+    "runner/open_test.py": "64a44f3cb40bbb184a615f7412412e3d8bc6fd0955d317dc68c7bf108f97972e",
+    "config/conditions.json": "5d2e192713fd10ed3a95f488eea0a974916421189d269e690fa27b0b542b2f0a",
+    "jobs/jobs.json": "4a837be0741b1dcb83e0ca76ba06ec11cb3cc15d47f17aecd41cd993f465c48a",
+    "config/profile_sets.json": "f78f03c6711711deebea750bd0ae49a642ad3471689fabf4e6190f84b478da37",
+    "stimuli/base_profiles.jsonl": "648785936229ff305b956f219e8e897bd9a1592d55157c9b2fd70e9c1d9bd0bc",
+    "banks/employers.json": "49e546cb4d46e90071072d9987336d607a0ea95094ef5da958ce4be3ea73bc83",
+    "banks/employers_extension_v2.json": "fef6bfb6090b3bd2d6b3c69b7ba7c5ab0896c0b89339be82247b862dce6ac6d4",
+    "scripts/build_stimuli.py": "05cab4a8bb1e726977f009acb30c856e836e158f2e48960416018995d331993e",
+    "scripts/build_shortlist_stimuli.py": "2603255230ca675ab862afac70a2fbc1b60c8ac3f0e196e0a3f2303c47b19bff",
+    "scripts/build_location_shortlist_stimuli.py": "0eeb9a1fe211229bb99a4312e1aee519d92aab449b4a12f2d3dd37cdfa9d420e"
+  },
+  "requests_sent_before_freeze": 0
+}

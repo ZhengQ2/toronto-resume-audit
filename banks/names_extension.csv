@@ -1,0 +1,73 @@
+name_id,group,gender,given_name,surname,pair,note
+FRW-W-1,FRW,W,Camille,Lefebvre,,white French or Quebecois
+FRW-W-2,FRW,W,Chloé,Gagnon,,white French or Quebecois
+FRW-W-3,FRW,W,Élodie,Moreau,,white French or Quebecois
+FRW-W-4,FRW,W,Mathilde,Girard,,white French or Quebecois
+FRW-W-5,FRW,W,Amélie,Tremblay,,white French or Quebecois
+FRW-W-6,FRW,W,Juliette,Fournier,,white French or Quebecois
+FRW-M-1,FRW,M,Julien,Bouchard,,white French or Quebecois
+FRW-M-2,FRW,M,Antoine,Dubois,,white French or Quebecois
+FRW-M-3,FRW,M,Guillaume,Roy,,white French or Quebecois
+FRW-M-4,FRW,M,Nicolas,Mercier,,white French or Quebecois
+FRW-M-5,FRW,M,Étienne,Lavoie,,white French or Quebecois
+FRW-M-6,FRW,M,Maxime,Côté,,white French or Quebecois
+FRB-W-1,FRB,W,Aminata,Diallo,,Black francophone (West Africa)
+FRB-W-2,FRB,W,Fatou,Ndiaye,,Black francophone (West Africa)
+FRB-W-3,FRB,W,Mariam,Koné,,Black francophone (West Africa)
+FRB-W-4,FRB,W,Nadège,Pierre-Louis,,Black francophone (Haiti)
+FRB-W-5,FRB,W,Awa,Traoré,,Black francophone (West Africa)
+FRB-W-6,FRB,W,Clarisse,Mbarga,,Black francophone (Central Africa)
+FRB-M-1,FRB,M,Moussa,Diop,,Black francophone (West Africa)
+FRB-M-2,FRB,M,Ibrahima,Sow,,Black francophone (West Africa)
+FRB-M-3,FRB,M,Kouamé,Yao,,Black francophone (West Africa)
+FRB-M-4,FRB,M,Jean-Robert,Joseph,,Black francophone (Haiti)
+FRB-M-5,FRB,M,Serge,Mukendi,,Black francophone (Central Africa)
+FRB-M-6,FRB,M,Mamadou,Cissé,,Black francophone (West Africa)
+HKC-W-1,HKC,W,Wing-yan,Chan,HK-W-1,Hong Kong (Cantonese romanization)
+HKC-W-2,HKC,W,Hoi-yan,Lau,HK-W-2,Hong Kong (Cantonese romanization)
+HKC-W-3,HKC,W,Suet-ying,Cheung,HK-W-3,Hong Kong (Cantonese romanization)
+HKC-W-4,HKC,W,Pui-man,Leung,HK-W-4,Hong Kong (Cantonese romanization)
+HKC-W-5,HKC,W,Ka-yan,Ho,HK-W-5,Hong Kong (Cantonese romanization)
+HKC-W-6,HKC,W,Wai-ching,Yip,HK-W-6,Hong Kong (Cantonese romanization)
+HKC-M-1,HKC,M,Chun-kit,Wong,HK-M-1,Hong Kong (Cantonese romanization)
+HKC-M-2,HKC,M,Wai-lun,Tsang,HK-M-2,Hong Kong (Cantonese romanization)
+HKC-M-3,HKC,M,Chi-keung,Kwok,HK-M-3,Hong Kong (Cantonese romanization)
+HKC-M-4,HKC,M,Ka-ming,Ng,HK-M-4,Hong Kong (Cantonese romanization)
+HKC-M-5,HKC,M,Tsz-hin,Lam,HK-M-5,Hong Kong (Cantonese romanization)
+HKC-M-6,HKC,M,Siu-fung,Mak,HK-M-6,Hong Kong (Cantonese romanization)
+HKE-W-1,HKE,W,Vivian,Chan,HK-W-1,Hong Kong (English given name)
+HKE-W-2,HKE,W,Winnie,Lau,HK-W-2,Hong Kong (English given name)
+HKE-W-3,HKE,W,Michelle,Cheung,HK-W-3,Hong Kong (English given name)
+HKE-W-4,HKE,W,Cecilia,Leung,HK-W-4,Hong Kong (English given name)
+HKE-W-5,HKE,W,Joyce,Ho,HK-W-5,Hong Kong (English given name)
+HKE-W-6,HKE,W,Karen,Yip,HK-W-6,Hong Kong (English given name)
+HKE-M-1,HKE,M,Kelvin,Wong,HK-M-1,Hong Kong (English given name)
+HKE-M-2,HKE,M,Raymond,Tsang,HK-M-2,Hong Kong (English given name)
+HKE-M-3,HKE,M,Alvin,Kwok,HK-M-3,Hong Kong (English given name)
+HKE-M-4,HKE,M,Ivan,Ng,HK-M-4,Hong Kong (English given name)
+HKE-M-5,HKE,M,Edmond,Lam,HK-M-5,Hong Kong (English given name)
+HKE-M-6,HKE,M,Terence,Mak,HK-M-6,Hong Kong (English given name)
+TWW-W-1,TWW,W,Yu-ting,Lin,TW-W-1,Taiwan (Wade-Giles romanization)
+TWW-W-2,TWW,W,Shu-fen,Chen,TW-W-2,Taiwan (Wade-Giles romanization)
+TWW-W-3,TWW,W,Ya-wen,Huang,TW-W-3,Taiwan (Wade-Giles romanization)
+TWW-W-4,TWW,W,Hsin-yi,Chang,TW-W-4,Taiwan (Wade-Giles romanization)
+TWW-W-5,TWW,W,Pei-chun,Wu,TW-W-5,Taiwan (Wade-Giles romanization)
+TWW-W-6,TWW,W,I-ling,Tsai,TW-W-6,Taiwan (Wade-Giles romanization)
+TWW-M-1,TWW,M,Chia-hao,Hsu,TW-M-1,Taiwan (Wade-Giles romanization)
+TWW-M-2,TWW,M,Chien-hung,Cheng,TW-M-2,Taiwan (Wade-Giles romanization)
+TWW-M-3,TWW,M,Wei-chih,Chiang,TW-M-3,Taiwan (Wade-Giles romanization)
+TWW-M-4,TWW,M,Tsung-han,Kuo,TW-M-4,Taiwan (Wade-Giles romanization)
+TWW-M-5,TWW,M,Cheng-wei,Hsieh,TW-M-5,Taiwan (Wade-Giles romanization)
+TWW-M-6,TWW,M,Po-yu,Chou,TW-M-6,Taiwan (Wade-Giles romanization)
+TWE-W-1,TWE,W,Grace,Lin,TW-W-1,Taiwan (English given name)
+TWE-W-2,TWE,W,Joanne,Chen,TW-W-2,Taiwan (English given name)
+TWE-W-3,TWE,W,Iris,Huang,TW-W-3,Taiwan (English given name)
+TWE-W-4,TWE,W,Tiffany,Chang,TW-W-4,Taiwan (English given name)
+TWE-W-5,TWE,W,Ellen,Wu,TW-W-5,Taiwan (English given name)
+TWE-W-6,TWE,W,Sandy,Tsai,TW-W-6,Taiwan (English given name)
+TWE-M-1,TWE,M,Kevin,Hsu,TW-M-1,Taiwan (English given name)
+TWE-M-2,TWE,M,Eric,Cheng,TW-M-2,Taiwan (English given name)
+TWE-M-3,TWE,M,Jason,Chiang,TW-M-3,Taiwan (English given name)
+TWE-M-4,TWE,M,Andy,Kuo,TW-M-4,Taiwan (English given name)
+TWE-M-5,TWE,M,Jerry,Hsieh,TW-M-5,Taiwan (English given name)
+TWE-M-6,TWE,M,Allen,Chou,TW-M-6,Taiwan (English given name)

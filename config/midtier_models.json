@@ -1,0 +1,47 @@
+{
+  "_note": "Claude Haiku 5.5 settings for the reasoning test (analysis/thinking_confirm_preregistration.md), read by runner/midtier.py. Both arms send the study's prompt and read a structured JSON answer; thinking is at the API default or disabled. Prices are USD per 1M tokens.",
+  "models": [
+    {
+      "name": "claude_haiku_structured",
+      "enabled": true,
+      "kind": "generative",
+      "adapter": "anthropic_structured",
+      "model_id": "claude-haiku-5-5",
+      "base_url": "https://api.anthropic.com",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "instruction_placement": "system",
+      "samples": 3,
+      "samples_mode": "separate_calls",
+      "logprobs": false,
+      "max_output_tokens": 2000,
+      "extra_body": {},
+      "max_concurrency": 8,
+      "requests_per_minute": 400,
+      "price_input_per_m": 0.1,
+      "price_output_per_m": 0.5
+    },
+    {
+      "name": "claude_haiku_structured_nothink",
+      "enabled": true,
+      "kind": "generative",
+      "adapter": "anthropic_structured",
+      "model_id": "claude-haiku-5-5",
+      "base_url": "https://api.anthropic.com",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "instruction_placement": "system",
+      "samples": 3,
+      "samples_mode": "separate_calls",
+      "logprobs": false,
+      "max_output_tokens": 2000,
+      "extra_body": {
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "max_concurrency": 8,
+      "requests_per_minute": 400,
+      "price_input_per_m": 0.1,
+      "price_output_per_m": 0.5
+    }
+  ]
+}

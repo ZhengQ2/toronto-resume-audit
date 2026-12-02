@@ -1,0 +1,269 @@
+{
+  "_note": "Fictional employers for the extension trial's new work locations, one per original slot (banks/employers.json), so sector, size and product stay constant and only the name and city change. QUE = Quebec, FRA = France, AFR = francophone West Africa (Senegal, Cote d'Ivoire), HKG = Hong Kong, TWN = Taiwan. Spot-check names against a web search before use. Version 2 (2026-12-01): the 14 names that overlapped with real organizations in the stimulus audit were replaced, and each replacement returned no matching organization in a web search.",
+  "slots": {
+    "S01": {
+      "QUE": {
+        "name": "Paiements Boréal inc.",
+        "city": "Montréal, Canada"
+      },
+      "FRA": {
+        "name": "Vervalle Paiements SAS",
+        "city": "Paris, France"
+      },
+      "AFR": {
+        "name": "Sokhanor Paiements SA",
+        "city": "Dakar, Senegal"
+      },
+      "HKG": {
+        "name": "Victoria Harbour Payments Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Formosa Payments Co., Ltd.",
+        "city": "Taipei, Taiwan"
+      }
+    },
+    "S02": {
+      "QUE": {
+        "name": "Logistique Saint-Laurent Technologies inc.",
+        "city": "Montréal, Canada"
+      },
+      "FRA": {
+        "name": "Corvanne Logistique SAS",
+        "city": "Lyon, France"
+      },
+      "AFR": {
+        "name": "Ébène Logistique Technologies SA",
+        "city": "Abidjan, Côte d'Ivoire"
+      },
+      "HKG": {
+        "name": "Lokwan Freight Technology Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Keelung Logistics Technology Co., Ltd.",
+        "city": "Taipei, Taiwan"
+      }
+    },
+    "S03": {
+      "QUE": {
+        "name": "Marché Érable inc.",
+        "city": "Montréal, Canada"
+      },
+      "FRA": {
+        "name": "Panierval SAS",
+        "city": "Paris, France"
+      },
+      "AFR": {
+        "name": "Marché Baobab SA",
+        "city": "Dakar, Senegal"
+      },
+      "HKG": {
+        "name": "Pearl Market Online Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Yushan Online Retail Co., Ltd.",
+        "city": "Taipei, Taiwan"
+      }
+    },
+    "S04": {
+      "QUE": {
+        "name": "Logiciels Santé Cèdre inc.",
+        "city": "Québec City, Canada"
+      },
+      "FRA": {
+        "name": "Santéplan Logiciels SAS",
+        "city": "Lyon, France"
+      },
+      "AFR": {
+        "name": "Santé Lagune Logiciels SA",
+        "city": "Abidjan, Côte d'Ivoire"
+      },
+      "HKG": {
+        "name": "Lantau Health Software Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Tamsui Medical Software Co., Ltd.",
+        "city": "Taipei, Taiwan"
+      }
+    },
+    "S05": {
+      "QUE": {
+        "name": "Télécom Rivenord inc.",
+        "city": "Montréal, Canada"
+      },
+      "FRA": {
+        "name": "Télévia Services SA",
+        "city": "Paris, France"
+      },
+      "AFR": {
+        "name": "Telkoura Services SA",
+        "city": "Dakar, Senegal"
+      },
+      "HKG": {
+        "name": "Tsing Yi Telecom Services Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Pacific Isle Telecom Services Co., Ltd.",
+        "city": "Taipei, Taiwan"
+      }
+    },
+    "S06": {
+      "QUE": {
+        "name": "Mutuelle d'assurances Pierrefonds",
+        "city": "Québec City, Canada"
+      },
+      "FRA": {
+        "name": "Mutuelle d'assurances Valrose",
+        "city": "Paris, France"
+      },
+      "AFR": {
+        "name": "Mutuelle d'assurances du Plateau",
+        "city": "Abidjan, Côte d'Ivoire"
+      },
+      "HKG": {
+        "name": "Wanchai Mutual Insurance Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Ruifang Mutual Insurance Co., Ltd.",
+        "city": "Taipei, Taiwan"
+      }
+    },
+    "S07": {
+      "QUE": {
+        "name": "Groupe Détail Rivebelle inc.",
+        "city": "Montréal, Canada"
+      },
+      "FRA": {
+        "name": "Groupe Vendravel SA",
+        "city": "Lille, France"
+      },
+      "AFR": {
+        "name": "Groupe Commerce Sénégambie SA",
+        "city": "Dakar, Senegal"
+      },
+      "HKG": {
+        "name": "Lunghin Retail Group Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Alishan Retail Group Co., Ltd.",
+        "city": "Taichung, Taiwan"
+      }
+    },
+    "S08": {
+      "QUE": {
+        "name": "Analytique Énergie Nordet inc.",
+        "city": "Montréal, Canada"
+      },
+      "FRA": {
+        "name": "Voltérane Analytique SAS",
+        "city": "Grenoble, France"
+      },
+      "AFR": {
+        "name": "Akwaba Analytique Énergie SA",
+        "city": "Abidjan, Côte d'Ivoire"
+      },
+      "HKG": {
+        "name": "Lamma Energy Analytics Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Hsinchu Energy Analytics Co., Ltd.",
+        "city": "Hsinchu, Taiwan"
+      }
+    },
+    "S09": {
+      "QUE": {
+        "name": "Technologies éducatives Clairsentier inc.",
+        "city": "Montréal, Canada"
+      },
+      "FRA": {
+        "name": "Savoirlan Technologies SAS",
+        "city": "Paris, France"
+      },
+      "AFR": {
+        "name": "Savoir Plus Technologies éducatives SA",
+        "city": "Dakar, Senegal"
+      },
+      "HKG": {
+        "name": "Sha Tin Learning Technologies Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Mingde Learning Technology Co., Ltd.",
+        "city": "Taipei, Taiwan"
+      }
+    },
+    "S10": {
+      "QUE": {
+        "name": "Voyages Ouestvent Technologies inc.",
+        "city": "Montréal, Canada"
+      },
+      "FRA": {
+        "name": "Escalvoy Technologies SAS",
+        "city": "Paris, France"
+      },
+      "AFR": {
+        "name": "Voyages Lagune Technologies SA",
+        "city": "Abidjan, Côte d'Ivoire"
+      },
+      "HKG": {
+        "name": "Tai Ping Travel Technologies Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Sun Moon Travel Technology Co., Ltd.",
+        "city": "Taipei, Taiwan"
+      }
+    },
+    "S11": {
+      "QUE": {
+        "name": "Logiciels industriels Chênefer inc.",
+        "city": "Québec City, Canada"
+      },
+      "FRA": {
+        "name": "Ferval Logiciels industriels SAS",
+        "city": "Toulouse, France"
+      },
+      "AFR": {
+        "name": "Logiciels industriels Rufisque SA",
+        "city": "Dakar, Senegal"
+      },
+      "HKG": {
+        "name": "Kwun Tong Industrial Software Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Chuwei Industrial Software Co., Ltd.",
+        "city": "Hsinchu, Taiwan"
+      }
+    },
+    "S12": {
+      "QUE": {
+        "name": "Ondelune Média inc.",
+        "city": "Montréal, Canada"
+      },
+      "FRA": {
+        "name": "Lumièrevision Médias SAS",
+        "city": "Paris, France"
+      },
+      "AFR": {
+        "name": "Balafonie Médias numériques SA",
+        "city": "Abidjan, Côte d'Ivoire"
+      },
+      "HKG": {
+        "name": "Mong Kok Streaming Media Ltd.",
+        "city": "Hong Kong"
+      },
+      "TWN": {
+        "name": "Lanyu Digital Media Co., Ltd.",
+        "city": "Taipei, Taiwan"
+      }
+    }
+  }
+}

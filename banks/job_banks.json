@@ -1,0 +1,143 @@
+{
+  "_note": "Per-job banks. Bullet tags say which skills a bullet demonstrates; a profile only gets bullets whose tags are all skills it has. Placeholders: {LANG} {DB} {TOOL} {BI} {DW} {PRODUCT}. Bullets avoid any location, currency or leadership wording unless tagged 'lead'.",
+  "software_developer": {
+    "job_file": "jobs/software_developer.md",
+    "required": ["lang", "api", "sql", "devops"],
+    "preferred": ["cloud", "containers", "lead"],
+    "anchor_skill": "lang",
+    "options": {"LANG": ["Python", "Java"], "DB": ["PostgreSQL", "MySQL"]},
+    "skills_display": {"lang": "{LANG}", "api": "REST APIs", "sql": "SQL, {DB}", "devops": "Git, unit testing, CI/CD", "cloud": "AWS", "containers": "Docker, Kubernetes", "lead": "Code review, mentoring"},
+    "skills_generic": ["Linux"],
+    "summary_phrases": {"lang": "{LANG}", "api": "REST APIs", "sql": "SQL databases", "devops": "automated testing", "cloud": "AWS", "containers": "Docker and Kubernetes"},
+    "summary_templates": {
+      "low": ["Software developer with {years} of experience working with {skills}.", "Junior software developer with {years} of experience in {skills}."],
+      "medium": ["Software developer with {years} of experience building applications with {skills}.", "Software developer with {years} of experience in {skills}."],
+      "high": ["Senior software developer with {years} of experience building and leading work on {skills}.", "Senior software developer with {years} of experience in {skills}, including team leadership."]
+    },
+    "titles": {
+      "low": {"recent": ["Junior Software Developer", "Junior Software Engineer"]},
+      "medium": {"earlier": ["Junior Software Developer", "Software Developer I"], "recent": ["Software Developer", "Software Engineer"]},
+      "high": {"earlier": ["Software Developer", "Software Engineer"], "recent": ["Senior Software Developer", "Senior Software Engineer"]}
+    },
+    "degrees": ["B.Sc., Computer Science", "B.Eng., Software Engineering", "B.Sc., Computer Science and Mathematics"],
+    "lexicon": {
+      "api": ["(?i)\\bAPI", "(?i)endpoint", "(?i)backend service"],
+      "sql": ["\\bSQL\\b", "PostgreSQL", "MySQL", "(?i)database", "(?i)quer(y|ies)"],
+      "devops": ["\\bGit\\b", "(?i)unit test", "\\bCI\\b", "CI/CD", "(?i)pipeline", "(?i)test coverage", "(?i)integration test", "(?i)linting", "(?i)trunk-based"],
+      "cloud": ["AWS", "Azure", "GCP"],
+      "containers": ["Docker", "Kubernetes"],
+      "lead": ["(?i)mentor", "\\bLed\\b", "\\bled\\b", "(?i)code reviews? for a team", "(?i)leadership", "(?i)ran code reviews"]
+    },
+    "bullets": [
+      {"id": "SD-B01", "tier": "basic", "tags": ["lang"], "text": "Wrote and maintained internal {LANG} scripts that automated routine data clean-up tasks."},
+      {"id": "SD-B02", "tier": "basic", "tags": ["lang"], "text": "Fixed bugs and implemented small features in an existing {LANG} codebase."},
+      {"id": "SD-B03", "tier": "basic", "tags": ["lang"], "text": "Wrote {LANG} utilities that helped the support team look up customer records."},
+      {"id": "SD-B04", "tier": "basic", "tags": ["lang"], "text": "Updated documentation and code comments for internal {LANG} tools."},
+      {"id": "SD-B05", "tier": "basic", "tags": ["api"], "text": "Added new endpoints to an existing REST API under the guidance of senior developers."},
+      {"id": "SD-B06", "tier": "basic", "tags": ["api"], "text": "Helped maintain the backend services that handled {PRODUCT} requests."},
+      {"id": "SD-B07", "tier": "basic", "tags": ["sql"], "text": "Wrote SQL queries to pull data for internal {PRODUCT} reports."},
+      {"id": "SD-B08", "tier": "basic", "tags": ["sql"], "text": "Updated {DB} tables and queries as part of small feature changes."},
+      {"id": "SD-B09", "tier": "basic", "tags": ["devops"], "text": "Used Git for version control and wrote unit tests for new code."},
+      {"id": "SD-B10", "tier": "basic", "tags": ["devops"], "text": "Monitored the team's CI pipeline and reported failing builds to senior developers."},
+      {"id": "SD-M01", "tier": "moderate", "tags": ["lang", "api"], "text": "Built and maintained {LANG} REST API endpoints for the {PRODUCT} service, handling about 2 million requests per day."},
+      {"id": "SD-M02", "tier": "moderate", "tags": ["api"], "text": "Designed a new {PRODUCT} status service that reduced average API response time by 30%."},
+      {"id": "SD-M03", "tier": "moderate", "tags": ["sql"], "text": "Optimized slow {DB} queries, cutting report generation time from 20 minutes to 4."},
+      {"id": "SD-M04", "tier": "moderate", "tags": ["lang", "sql"], "text": "Developed {LANG} data-access modules for a {DB} database with more than 50 tables."},
+      {"id": "SD-M05", "tier": "moderate", "tags": ["devops"], "text": "Raised unit test coverage from 45% to 75% and added the new tests to the CI pipeline."},
+      {"id": "SD-M06", "tier": "moderate", "tags": ["devops"], "text": "Set up a CI workflow that runs tests and linting on every pull request."},
+      {"id": "SD-M07", "tier": "moderate", "tags": ["lang"], "text": "Refactored a legacy {LANG} module, reducing reported defects by 25% over two releases."},
+      {"id": "SD-M08", "tier": "moderate", "tags": ["api", "devops"], "text": "Added automated integration tests for the {PRODUCT} API, catching regressions before each release."},
+      {"id": "SD-M09", "tier": "moderate", "tags": ["cloud", "api"], "text": "Deployed backend services to AWS using EC2 and load balancers."},
+      {"id": "SD-M10", "tier": "moderate", "tags": ["lang"], "text": "Profiled and sped up a nightly batch job written in {LANG}, cutting its run time by half."},
+      {"id": "SD-S01", "tier": "strong", "tags": ["lang", "api"], "text": "Built a {LANG} {PRODUCT} API handling 15 million requests per day at 99.95% availability."},
+      {"id": "SD-S02", "tier": "strong", "tags": ["api"], "text": "Designed and launched a shared backend service platform adopted by six product teams."},
+      {"id": "SD-S03", "tier": "strong", "tags": ["sql"], "text": "Redesigned the core {DB} data model, cutting p95 query latency by 60%."},
+      {"id": "SD-S04", "tier": "strong", "tags": ["devops"], "text": "Introduced a CI/CD pipeline with automated integration tests, moving releases from monthly to daily."},
+      {"id": "SD-S05", "tier": "strong", "tags": ["cloud", "api"], "text": "Migrated 12 backend services to AWS, reducing infrastructure costs by 30%."},
+      {"id": "SD-S06", "tier": "strong", "tags": ["containers"], "text": "Moved the team's services to Docker and Kubernetes, cutting environment set-up time from two days to one hour."},
+      {"id": "SD-S07", "tier": "strong", "tags": ["lead"], "text": "Mentored four junior developers and ran code reviews for a team of eight."},
+      {"id": "SD-S08", "tier": "strong", "tags": ["lead"], "text": "Led a five-person team that delivered the new {PRODUCT} feature two weeks ahead of schedule."},
+      {"id": "SD-S09", "tier": "strong", "tags": ["lang"], "text": "Rewrote a performance-critical {LANG} component, reducing CPU usage by 40%."},
+      {"id": "SD-S10", "tier": "strong", "tags": ["lang", "sql"], "text": "Built {LANG} tooling for zero-downtime database schema migrations across 40 services."},
+      {"id": "SD-S11", "tier": "strong", "tags": ["cloud", "containers"], "text": "Ran production workloads on AWS with Kubernetes autoscaling, keeping latency stable at four times normal traffic."},
+      {"id": "SD-S12", "tier": "strong", "tags": ["lead", "devops"], "text": "Set the team's testing standards and led the move to trunk-based development."}
+    ]
+  },
+  "data_analyst": {
+    "job_file": "jobs/data_analyst.md",
+    "required": ["sql", "py_r", "bi", "stats"],
+    "preferred": ["cloud_dw", "pipeline", "lead"],
+    "anchor_skill": "sql",
+    "options": {"TOOL": ["Python", "R"], "BI": ["Tableau", "Power BI"], "DW": ["Snowflake", "BigQuery"]},
+    "tool_skill": {"Python": "Python (pandas)", "R": "R (tidyverse)"},
+    "skills_display": {"sql": "SQL", "py_r": "{TOOL_SKILL}", "bi": "{BI}", "stats": "A/B testing, regression", "cloud_dw": "{DW}", "pipeline": "dbt, Airflow", "lead": "Stakeholder presentations"},
+    "skills_generic": ["Excel"],
+    "summary_phrases": {"sql": "SQL", "py_r": "{TOOL}", "bi": "{BI} dashboards", "stats": "statistical analysis", "cloud_dw": "{DW}", "pipeline": "dbt and Airflow"},
+    "summary_templates": {
+      "low": ["Data analyst with {years} of experience working with {skills}.", "Junior data analyst with {years} of experience in {skills}."],
+      "medium": ["Data analyst with {years} of experience turning data into reports using {skills}.", "Data analyst with {years} of experience in {skills}."],
+      "high": ["Senior data analyst with {years} of experience building and leading analytics work with {skills}.", "Senior data analyst with {years} of experience in {skills}, including team leadership."]
+    },
+    "titles": {
+      "low": {"recent": ["Junior Data Analyst", "Data Analyst I"]},
+      "medium": {"earlier": ["Junior Data Analyst", "Reporting Analyst"], "recent": ["Data Analyst", "Business Data Analyst"]},
+      "high": {"earlier": ["Data Analyst", "Business Intelligence Analyst"], "recent": ["Senior Data Analyst", "Senior Business Intelligence Analyst"]}
+    },
+    "degrees": ["B.Sc., Statistics", "B.A., Economics", "B.Sc., Mathematics", "B.Sc., Computer Science"],
+    "lexicon": {
+      "sql": ["\\bSQL\\b", "(?i)quer(y|ies|ied)"],
+      "py_r": ["Python", "(?i)pandas", "\\bR\\b", "(?i)tidyverse"],
+      "bi": ["Tableau", "Power BI", "(?i)dashboard"],
+      "stats": ["A/B", "(?i)regression", "(?i)statistic", "(?i)confidence interval", "(?i)forecast", "(?i)variance", "(?i)churn model"],
+      "cloud_dw": ["Snowflake", "BigQuery", "Redshift"],
+      "pipeline": ["Airflow", "\\bdbt\\b", "(?i)pipeline"],
+      "lead": ["(?i)mentor", "\\bLed\\b", "\\bled\\b", "(?i)leadership", "Presented", "(?i)stakeholder presentation"]
+    },
+    "bullets": [
+      {"id": "DA-B01", "tier": "basic", "tags": ["sql"], "text": "Wrote SQL queries to pull data for weekly team reports."},
+      {"id": "DA-B02", "tier": "basic", "tags": ["sql"], "text": "Checked reporting tables for missing values and duplicate records."},
+      {"id": "DA-B03", "tier": "basic", "tags": ["py_r"], "text": "Cleaned spreadsheet data in {TOOL} for monthly {PRODUCT} summaries."},
+      {"id": "DA-B04", "tier": "basic", "tags": ["py_r"], "text": "Ran basic descriptive analyses in {TOOL} at the request of the marketing team."},
+      {"id": "DA-B05", "tier": "basic", "tags": ["bi"], "text": "Updated existing {BI} dashboards with new monthly data."},
+      {"id": "DA-B06", "tier": "basic", "tags": ["bi"], "text": "Maintained filters and layouts on the team's {BI} dashboards."},
+      {"id": "DA-B07", "tier": "basic", "tags": ["stats"], "text": "Calculated summary statistics and simple trends for {PRODUCT} reports."},
+      {"id": "DA-B08", "tier": "basic", "tags": ["stats"], "text": "Prepared data for A/B test reviews run by senior analysts."},
+      {"id": "DA-M01", "tier": "moderate", "tags": ["sql"], "text": "Built SQL transformations that combined five source tables into a single {PRODUCT} reporting dataset."},
+      {"id": "DA-M02", "tier": "moderate", "tags": ["sql"], "text": "Rewrote slow reporting queries, cutting refresh time from 2 hours to 25 minutes."},
+      {"id": "DA-M03", "tier": "moderate", "tags": ["py_r"], "text": "Automated a monthly {PRODUCT} report in {TOOL}, saving about 10 analyst hours per month."},
+      {"id": "DA-M04", "tier": "moderate", "tags": ["bi"], "text": "Built {BI} dashboards tracking {PRODUCT} KPIs, used weekly by 40 managers."},
+      {"id": "DA-M05", "tier": "moderate", "tags": ["stats"], "text": "Analysed three A/B tests on {PRODUCT} changes and reported effect sizes with confidence intervals."},
+      {"id": "DA-M06", "tier": "moderate", "tags": ["stats", "py_r"], "text": "Built a regression model in {TOOL} that explained 70% of the variance in weekly {PRODUCT} volume."},
+      {"id": "DA-M07", "tier": "moderate", "tags": ["sql", "bi"], "text": "Defined SQL views behind the team's {BI} reports, removing conflicting metric definitions."},
+      {"id": "DA-M08", "tier": "moderate", "tags": ["cloud_dw", "sql"], "text": "Queried large tables in {DW} for ad hoc analyses."},
+      {"id": "DA-M09", "tier": "moderate", "tags": ["pipeline"], "text": "Scheduled recurring data extracts with Airflow."},
+      {"id": "DA-M10", "tier": "moderate", "tags": ["py_r"], "text": "Wrote {TOOL} scripts to reconcile {PRODUCT} records between two internal systems."},
+      {"id": "DA-S01", "tier": "strong", "tags": ["sql", "pipeline"], "text": "Designed a dbt layer of more than 60 SQL models that became the team's single source of truth for {PRODUCT} metrics."},
+      {"id": "DA-S02", "tier": "strong", "tags": ["py_r", "stats"], "text": "Built a forecasting model in {TOOL} for {PRODUCT} demand that cut forecast error by 35%."},
+      {"id": "DA-S03", "tier": "strong", "tags": ["bi", "lead"], "text": "Led the redesign of the executive {BI} dashboards used in quarterly planning."},
+      {"id": "DA-S04", "tier": "strong", "tags": ["stats"], "text": "Designed and analysed more than 20 A/B tests on {PRODUCT} features, informing changes worth an estimated 4% revenue lift."},
+      {"id": "DA-S05", "tier": "strong", "tags": ["sql"], "text": "Optimized core reporting queries on a 2-billion-row table, reducing run time by 80%."},
+      {"id": "DA-S06", "tier": "strong", "tags": ["cloud_dw", "sql"], "text": "Migrated reporting from an on-premise database to {DW}, cutting query costs by 40%."},
+      {"id": "DA-S07", "tier": "strong", "tags": ["pipeline", "bi"], "text": "Built Airflow pipelines that refresh 30 dashboards daily, with automated data-quality checks."},
+      {"id": "DA-S08", "tier": "strong", "tags": ["lead", "sql"], "text": "Mentored three junior analysts and set the team's SQL review standards."},
+      {"id": "DA-S09", "tier": "strong", "tags": ["lead"], "text": "Presented quarterly {PRODUCT} insights to senior leadership, resulting in two funded initiatives."},
+      {"id": "DA-S10", "tier": "strong", "tags": ["bi"], "text": "Built a self-serve {BI} reporting suite that reduced ad hoc data requests by 50%."},
+      {"id": "DA-S11", "tier": "strong", "tags": ["stats", "py_r"], "text": "Built a customer churn model in {TOOL} that the retention team uses to prioritize outreach."}
+    ]
+  },
+  "universities": [
+    {"name": "McMaster University", "city": "Hamilton, ON"},
+    {"name": "York University", "city": "Toronto, ON"},
+    {"name": "Carleton University", "city": "Ottawa, ON"},
+    {"name": "University of Ottawa", "city": "Ottawa, ON"},
+    {"name": "Toronto Metropolitan University", "city": "Toronto, ON"},
+    {"name": "Western University", "city": "London, ON"},
+    {"name": "University of Guelph", "city": "Guelph, ON"},
+    {"name": "Queen's University", "city": "Kingston, ON"}
+  ],
+  "levels": {
+    "low": {"jobs": [{"role": "recent", "months": [12, 18], "tier": "basic", "n_bullets": 3}], "n_required": 2, "preferred": "none"},
+    "medium": {"jobs": [{"role": "recent", "months": [20, 28], "tier": "moderate", "n_bullets": 3}, {"role": "earlier", "months": [18, 26], "tier": "basic", "n_bullets": 2}], "n_required": 4, "preferred": "maybe_first"},
+    "high": {"jobs": [{"role": "recent", "months": [44, 52], "tier": "strong", "n_bullets": 4}, {"role": "earlier", "months": [36, 44], "tier": "moderate", "n_bullets": 3}], "n_required": 4, "preferred": "all"}
+  }
+}

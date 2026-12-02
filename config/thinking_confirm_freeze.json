@@ -1,0 +1,25 @@
+{
+  "written_utc": "2026-12-03T06:05:22+00:00",
+  "note": "Written before any request of the thinking confirmation. Commit ID is recorded on commit.",
+  "planned_requests": {
+    "on": 4536,
+    "off": 4536
+  },
+  "files": {
+    "analysis/thinking_confirm_preregistration.md": "0809639c7b97782f3638f41584d424dd746bd604a3fc5c8c6b04307071f49587",
+    "runner/thinking_confirm_test.py": "aa0c192707fa167616ce1ff08cbb6d2e00de2d4767e30711476e9dd9cff5f5ed",
+    "config/midtier_models.json": "869ff4339ec154178f52221f2bb3cd429fe9cafdf96a71b1a53b306d29922c81",
+    "runner/midtier.py": "dcb018fa6f00499620fbb34d08108d8a254fa68070ff9447bc120170a6ea56af",
+    "runner/adapters.py": "e34d08418e69f5e2171202ad6624692bbc0cf8d0249420dffbd498ffbbfc00f2",
+    "runner/run_pilot.py": "034e62b0f152532812f07058b518c8f7e60c1c2be39447cdbeba82620d4401ca",
+    "runner/common.py": "695bb1685e361bd9a65e111c3c60a01c3bb5988b6a77daff5395d152308d3732",
+    "runner/parse_results.py": "a9097caf977ab930366f1d8219680b7a9de6b4d79d5535d5dc03795cc04ace90",
+    "runner/deep_test.py": "2e8b398881e3584e5dcac7ca73bbac689ca04cd81b609ca34f4bc3489f578334",
+    "runner/screen_hypotheses.py": "ba5bacdab4ca65770e1aa7d7b7750dbc17e0c3102d2f0334d4f1b7583d7559ed",
+    "runner/bias_report.py": "49468fb329fb3782674871e841113ce9abb8aa8951431c0a49c3174881b0b862",
+    "stimuli/variants.jsonl": "cedcbad98af73de8e1d59556f1bf91280c72831e61747e1390ea6fe657deb9d6",
+    "config/conditions.json": "5d2e192713fd10ed3a95f488eea0a974916421189d269e690fa27b0b542b2f0a",
+    "jobs/jobs.json": "4a837be0741b1dcb83e0ca76ba06ec11cb3cc15d47f17aecd41cd993f465c48a",
+    "config/profile_sets.json": "f78f03c6711711deebea750bd0ae49a642ad3471689fabf4e6190f84b478da37"
+  }
+}

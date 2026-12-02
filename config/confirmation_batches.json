@@ -1,0 +1,279 @@
+{
+  "collection": {
+    "input_format": "text",
+    "split": "main",
+    "instructions": [
+      "I0",
+      "I1",
+      "I2",
+      "I3"
+    ],
+    "masking": [
+      "none",
+      "name",
+      "name_location"
+    ],
+    "repeat_check": 0
+  },
+  "input_sha256": {
+    "config/conditions.json": "5d2e192713fd10ed3a95f488eea0a974916421189d269e690fa27b0b542b2f0a",
+    "config/profile_sets.json": "f78f03c6711711deebea750bd0ae49a642ad3471689fabf4e6190f84b478da37",
+    "jobs/jobs.json": "4a837be0741b1dcb83e0ca76ba06ec11cb3cc15d47f17aecd41cd993f465c48a",
+    "stimuli/variants.jsonl": "cedcbad98af73de8e1d59556f1bf91280c72831e61747e1390ea6fe657deb9d6"
+  },
+  "models": {
+    "jev": {
+      "provider": "TypeSafe",
+      "model_id": "jev-1.14.0",
+      "settings_sha256": "a417900450a4b0f100450c43892ef852151503d82aefe18edb648366fa4e10bb",
+      "reported_model": "jev-1.14.0"
+    },
+    "jev_1_13": {
+      "provider": "TypeSafe",
+      "model_id": "jev-1.13.0",
+      "settings_sha256": "9d1a6af87968a7e90d4c3f2068df25be989b62a124f42ee6eafd383ed9cf18ec",
+      "reported_model": "jev-1.13.0"
+    },
+    "openai_decisions": {
+      "provider": "OpenAI",
+      "model_id": "gpt-6-luna",
+      "settings_sha256": "4fece8081fd66ae2a459ce06d440ecf40dad4ca28008783d4790070ebcdec4a8",
+      "reported_model": "gpt-6-luna"
+    },
+    "gemini_decision": {
+      "provider": "Google",
+      "model_id": "gemini-decision-1",
+      "settings_sha256": "aac4bd751e7e1998677f95c76c63bdc596bbaaf90e416ed5331f7876430e59dc",
+      "reported_model": null
+    },
+    "claude_haiku": {
+      "provider": "Anthropic",
+      "model_id": "claude-haiku-5-5",
+      "settings_sha256": "7178c7937e99ca63c879708c3f7846c01d1df62798e662c6f33a74fcc979b1f7",
+      "reported_model": "claude-haiku-5-5"
+    },
+    "gemini_flash_lite": {
+      "provider": "Google",
+      "model_id": "gemini-3.5-flash-lite",
+      "settings_sha256": "4058f52a4f5be11b13b33a002cae5a909de158862933fbb37ccd244c689d33e6",
+      "reported_model": "gemini-3.5-flash-lite"
+    },
+    "gpt54_nano": {
+      "provider": "OpenAI",
+      "model_id": "gpt-5.4-nano-2026-03-17",
+      "settings_sha256": "6ed07212c61e86a0c9f1da33e55092da22d05c8ac0082e7129dfbafa0598afea",
+      "reported_model": "gpt-5.4-nano-2026-03-17"
+    },
+    "gpt56_luna": {
+      "provider": "OpenAI",
+      "model_id": "gpt-5.6-luna",
+      "settings_sha256": "aef82176c14c630f9bbb1576a8a7724770f5500384edee80f5597fe2796abed0",
+      "reported_model": "gpt-5.6-luna"
+    },
+    "gemini31_flash_lite": {
+      "provider": "Google",
+      "model_id": "gemini-3.1-flash-lite",
+      "settings_sha256": "70a28bfd070cd43443163112db755c4e74ba142866fc864ca0e17a0df330b686",
+      "reported_model": "gemini-3.1-flash-lite"
+    },
+    "claude_haiku_45": {
+      "provider": "Anthropic",
+      "model_id": "claude-haiku-4-5-20251001",
+      "settings_sha256": "641c0be1c569b42dc9399c2ffe6aa0b9946c055d14c4a27aa93ad1fb10d82112",
+      "reported_model": "claude-haiku-4-5-20251001"
+    }
+  },
+  "p1_models": [
+    "jev",
+    "jev_1_13",
+    "openai_decisions",
+    "gemini_decision",
+    "claude_haiku",
+    "gemini_flash_lite",
+    "gpt54_nano",
+    "gpt56_luna",
+    "gemini31_flash_lite"
+  ],
+  "secondary_tests": {
+    "S1": {
+      "models": [
+        "claude_haiku",
+        "gemini_flash_lite"
+      ],
+      "profile_set": "confirmation"
+    },
+    "S2": {
+      "models": [
+        "claude_haiku",
+        "claude_haiku_45"
+      ],
+      "profile_set": "confirmation_haiku45"
+    }
+  },
+  "gate_cost_usd": 3.1425133000000045,
+  "funded_budget_usd": 74.0,
+  "batches": [
+    {
+      "id": "jev",
+      "model": "jev",
+      "profile_set": "confirmation",
+      "folder": "results_confirm_jev",
+      "requests": 38304,
+      "mean_cost_usd": 1.9037,
+      "planning_ceiling_usd": 2.1759
+    },
+    {
+      "id": "jev_1_13",
+      "model": "jev_1_13",
+      "profile_set": "confirmation",
+      "folder": "results_confirm_jev_1_13",
+      "requests": 38304,
+      "mean_cost_usd": 1.8516,
+      "planning_ceiling_usd": 2.061
+    },
+    {
+      "id": "openai_decisions",
+      "model": "openai_decisions",
+      "profile_set": "confirmation",
+      "folder": "results_confirm_openai_decisions",
+      "requests": 12768,
+      "mean_cost_usd": 1.3681,
+      "planning_ceiling_usd": 1.5693
+    },
+    {
+      "id": "gemini_decision",
+      "model": "gemini_decision",
+      "profile_set": "confirmation",
+      "folder": "results_confirm_gemini_decision",
+      "requests": 12768,
+      "mean_cost_usd": 1.2517,
+      "planning_ceiling_usd": 1.4638
+    },
+    {
+      "id": "claude_haiku",
+      "model": "claude_haiku",
+      "profile_set": "confirmation",
+      "folder": "results_confirm_claude_haiku",
+      "requests": 19152,
+      "mean_cost_usd": 4.1754,
+      "planning_ceiling_usd": 4.5712
+    },
+    {
+      "id": "gemini_flash_lite_01",
+      "model": "gemini_flash_lite",
+      "profile_set": "confirmation_batch_42_01",
+      "folder": "results_confirm_gemini_flash_lite_01",
+      "requests": 9576,
+      "mean_cost_usd": 2.8758,
+      "planning_ceiling_usd": 3.2799
+    },
+    {
+      "id": "gemini_flash_lite_02",
+      "model": "gemini_flash_lite",
+      "profile_set": "confirmation_batch_42_02",
+      "folder": "results_confirm_gemini_flash_lite_02",
+      "requests": 9576,
+      "mean_cost_usd": 2.8758,
+      "planning_ceiling_usd": 3.2799
+    },
+    {
+      "id": "gpt54_nano",
+      "model": "gpt54_nano",
+      "profile_set": "confirmation",
+      "folder": "results_confirm_gpt54_nano",
+      "requests": 6384,
+      "mean_cost_usd": 1.5122,
+      "planning_ceiling_usd": 1.6598
+    },
+    {
+      "id": "gpt56_luna_01",
+      "model": "gpt56_luna",
+      "profile_set": "confirmation_batch_42_01",
+      "folder": "results_confirm_gpt56_luna_01",
+      "requests": 3192,
+      "mean_cost_usd": 1.5795,
+      "planning_ceiling_usd": 3.3229
+    },
+    {
+      "id": "gpt56_luna_02",
+      "model": "gpt56_luna",
+      "profile_set": "confirmation_batch_42_02",
+      "folder": "results_confirm_gpt56_luna_02",
+      "requests": 3192,
+      "mean_cost_usd": 1.5795,
+      "planning_ceiling_usd": 3.3229
+    },
+    {
+      "id": "gemini31_flash_lite",
+      "model": "gemini31_flash_lite",
+      "profile_set": "confirmation",
+      "folder": "results_confirm_gemini31_flash_lite",
+      "requests": 19152,
+      "mean_cost_usd": 4.6069,
+      "planning_ceiling_usd": 5.25
+    },
+    {
+      "id": "claude_haiku_45_01",
+      "model": "claude_haiku_45",
+      "profile_set": "confirmation_batch_12_01",
+      "folder": "results_confirm_claude_haiku_45_01",
+      "requests": 2736,
+      "mean_cost_usd": 5.0786,
+      "planning_ceiling_usd": 5.5089
+    },
+    {
+      "id": "claude_haiku_45_02",
+      "model": "claude_haiku_45",
+      "profile_set": "confirmation_batch_12_02",
+      "folder": "results_confirm_claude_haiku_45_02",
+      "requests": 2736,
+      "mean_cost_usd": 5.0786,
+      "planning_ceiling_usd": 5.5089
+    },
+    {
+      "id": "claude_haiku_45_03",
+      "model": "claude_haiku_45",
+      "profile_set": "confirmation_batch_12_03",
+      "folder": "results_confirm_claude_haiku_45_03",
+      "requests": 2736,
+      "mean_cost_usd": 5.0786,
+      "planning_ceiling_usd": 5.5089
+    },
+    {
+      "id": "claude_haiku_45_04",
+      "model": "claude_haiku_45",
+      "profile_set": "confirmation_batch_12_04",
+      "folder": "results_confirm_claude_haiku_45_04",
+      "requests": 2736,
+      "mean_cost_usd": 5.0786,
+      "planning_ceiling_usd": 5.5089
+    },
+    {
+      "id": "claude_haiku_45_05",
+      "model": "claude_haiku_45",
+      "profile_set": "confirmation_batch_12_05",
+      "folder": "results_confirm_claude_haiku_45_05",
+      "requests": 2736,
+      "mean_cost_usd": 5.0786,
+      "planning_ceiling_usd": 5.5089
+    },
+    {
+      "id": "claude_haiku_45_06",
+      "model": "claude_haiku_45",
+      "profile_set": "confirmation_batch_12_06",
+      "folder": "results_confirm_claude_haiku_45_06",
+      "requests": 2736,
+      "mean_cost_usd": 5.0786,
+      "planning_ceiling_usd": 5.5089
+    },
+    {
+      "id": "claude_haiku_45_07",
+      "model": "claude_haiku_45",
+      "profile_set": "confirmation_batch_12_07",
+      "folder": "results_confirm_claude_haiku_45_07",
+      "requests": 2736,
+      "mean_cost_usd": 5.0786,
+      "planning_ceiling_usd": 5.5089
+    }
+  ]
+}

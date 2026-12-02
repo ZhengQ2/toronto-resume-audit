@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these stimuli, please cite the report below."
+title: "Toronto résumé-screening audit"
+authors:
+  - family-names: Qiu
+    given-names: Zheng
+date-released: 2026-12-02
+repository-code: "https://github.com/ZhengQ2/toronto-resume-audit"
+license: MIT
+preferred-citation:
+  type: report
+  title: "Name Cues and the Canadian Experience Barrier in LLM Résumé Screening"
+  authors:
+    - family-names: Qiu
+      given-names: Zheng
+  institution:
+    name: "University of Waterloo"
+  notes: "ECE750T final report"
+  year: 2026
